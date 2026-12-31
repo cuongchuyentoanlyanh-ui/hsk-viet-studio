@@ -1,0 +1,107 @@
+{
+  "initials": [
+    { "symbol": "b", "sample": "波", "pinyin": "bō", "tip": "Giống 'p' tiếng Việt nhưng không bật hơi, khép hai môi." },
+    { "symbol": "p", "sample": "坡", "pinyin": "pō", "tip": "Giống 'p' bật hơi mạnh từ hai môi." },
+    { "symbol": "m", "sample": "摸", "pinyin": "mō", "tip": "Giống âm 'm' trong tiếng Việt." },
+    { "symbol": "f", "sample": "佛", "pinyin": "fó", "tip": "Giống âm 'ph' trong tiếng Việt." },
+    { "symbol": "d", "sample": "得", "pinyin": "dé", "tip": "Giống âm 't' tiếng Việt, đầu lưỡi chạm lợi trên." },
+    { "symbol": "t", "sample": "特", "pinyin": "tè", "tip": "Giống 'th' bật hơi mạnh, không nhẹ như 'th' Việt." },
+    { "symbol": "n", "sample": "讷", "pinyin": "nè", "tip": "Giống âm 'n' trong tiếng Việt." },
+    { "symbol": "l", "sample": "勒", "pinyin": "lè", "tip": "Giống âm 'l' trong tiếng Việt." },
+    { "symbol": "g", "sample": "哥", "pinyin": "gē", "tip": "Giống âm 'c/k' trong tiếng Việt, không bật hơi." },
+    { "symbol": "k", "sample": "科", "pinyin": "kē", "tip": "Giống âm 'kh/k' bật hơi mạnh từ cuống lưỡi." },
+    { "symbol": "h", "sample": "喝", "pinyin": "hē", "tip": "Giống 'h' pha nhẹ 'kh' từ cổ họng." },
+    { "symbol": "j", "sample": "基", "pinyin": "jī", "tip": "Giống 'ch' nhẹ, mặt lưỡi nâng lên sát ngạc cứng." },
+    { "symbol": "q", "sample": "欺", "pinyin": "qī", "tip": "Giống 'j' nhưng bật hơi rõ ràng." },
+    { "symbol": "x", "sample": "希", "pinyin": "xī", "tip": "Giống 'x' nhẹ, khóe miệng hơi kéo sang hai bên." },
+    { "symbol": "zh", "sample": "知", "pinyin": "zhī", "tip": "Giống 'tr' uốn lưỡi lên vòm miệng, không bật hơi." },
+    { "symbol": "ch", "sample": "吃", "pinyin": "chī", "tip": "Giống 'zh' nhưng bật hơi mạnh." },
+    { "symbol": "sh", "sample": "诗", "pinyin": "shī", "tip": "Giống 's' uốn lưỡi, hơi xì nhẹ qua khe răng." },
+    { "symbol": "r", "sample": "日", "pinyin": "rì", "tip": "Giống 'r' uốn lưỡi êm, không rung mạnh." },
+    { "symbol": "z", "sample": "资", "pinyin": "zī", "tip": "Đầu lưỡi thẳng chạm sau răng trên, giống 't+x' gọn." },
+    { "symbol": "c", "sample": "雌", "pinyin": "cí", "tip": "Giống 'z' nhưng bật hơi mạnh." },
+    { "symbol": "s", "sample": "思", "pinyin": "sī", "tip": "Giống âm 'x' sắc tiếng Việt, lưỡi thẳng." },
+    { "symbol": "y", "sample": "衣", "pinyin": "yī", "tip": "Bán nguyên âm 'i', dùng khi đứng đầu âm tiết." },
+    { "symbol": "w", "sample": "乌", "pinyin": "wū", "tip": "Bán nguyên âm 'u', dùng khi đứng đầu âm tiết." }
+  ],
+  "finals": [
+    { "symbol": "a", "sample": "啊", "pinyin": "ā", "group": "Đơn", "tip": "Mở miệng rộng như 'a' tiếng Việt." },
+    { "symbol": "o", "sample": "喔", "pinyin": "ō", "group": "Đơn", "tip": "Tròn môi vừa, gần giống 'ô' pha 'uô'." },
+    { "symbol": "e", "sample": "鹅", "pinyin": "é", "group": "Đơn", "tip": "Giống 'ơ' ngả về 'ưa' khi đứng một mình." },
+    { "symbol": "i", "sample": "衣", "pinyin": "yī", "group": "Đơn", "tip": "Giống 'i' (sau zh/ch/sh/r/z/c/s đọc như âm ư đục)." },
+    { "symbol": "u", "sample": "乌", "pinyin": "wū", "group": "Đơn", "tip": "Tròn môi rõ như 'u' tiếng Việt." },
+    { "symbol": "ü", "sample": "迂", "pinyin": "yū", "group": "Đơn", "tip": "Môi tròn như 'u' nhưng đọc âm 'i' (viết bỏ dấu chấm sau j, q, x, y)." },
+    { "symbol": "ai", "sample": "爱", "pinyin": "ài", "group": "Kép", "tip": "Giống 'ai' tiếng Việt." },
+    { "symbol": "ei", "sample": "杯", "pinyin": "bēi", "group": "Kép", "tip": "Giống 'ây' tiếng Việt." },
+    { "symbol": "ao", "sample": "好", "pinyin": "hǎo", "group": "Kép", "tip": "Giống 'ao' tiếng Việt." },
+    { "symbol": "ou", "sample": "欧", "pinyin": "ōu", "group": "Kép", "tip": "Giống 'âu' hoặc 'ô-u' tròn môi." },
+    { "symbol": "ia", "sample": "家", "pinyin": "jiā", "group": "Kép", "tip": "Lướt nhanh 'i' sang 'a'." },
+    { "symbol": "ie", "sample": "姐", "pinyin": "jiě", "group": "Kép", "tip": "Giống 'i-ê' nhẹ." },
+    { "symbol": "ua", "sample": "花", "pinyin": "huā", "group": "Kép", "tip": "Giống 'oa' tiếng Việt." },
+    { "symbol": "uo", "sample": "我", "pinyin": "wǒ", "group": "Kép", "tip": "Giống 'uô' tròn môi." },
+    { "symbol": "üe", "sample": "月", "pinyin": "yuè", "group": "Kép", "tip": "Lướt từ 'ü' sang 'ê'." },
+    { "symbol": "iao", "sample": "小", "pinyin": "xiǎo", "group": "Kép", "tip": "Giống 'i-ao' tiếng Việt." },
+    { "symbol": "iu", "sample": "六", "pinyin": "liù", "group": "Kép", "tip": "Viết tắt của iou, đọc nhanh 'i-âu'." },
+    { "symbol": "uai", "sample": "快", "pinyin": "kuài", "group": "Kép", "tip": "Giống 'oai' tiếng Việt." },
+    { "symbol": "ui", "sample": "水", "pinyin": "shuǐ", "group": "Kép", "tip": "Viết tắt của uei, đọc 'u-ây'." },
+    { "symbol": "an", "sample": "安", "pinyin": "ān", "group": "Mũi", "tip": "Giống 'an' tiếng Việt." },
+    { "symbol": "en", "sample": "恩", "pinyin": "ēn", "group": "Mũi", "tip": "Giống 'ân' tiếng Việt." },
+    { "symbol": "in", "sample": "因", "pinyin": "yīn", "group": "Mũi", "tip": "Giống 'in' tiếng Việt." },
+    { "symbol": "un", "sample": "春", "pinyin": "chūn", "group": "Mũi", "tip": "Viết tắt của uen, đọc 'uân'." },
+    { "symbol": "ün", "sample": "云", "pinyin": "yún", "group": "Mũi", "tip": "Tròn môi 'ü' kết thúc bằng 'n'." },
+    { "symbol": "ang", "sample": "昂", "pinyin": "áng", "group": "Mũi", "tip": "Âm 'a' ngân dài xuống họng 'ang'." },
+    { "symbol": "eng", "sample": "冷", "pinyin": "lěng", "group": "Mũi", "tip": "Giống 'âng' ngân mũi." },
+    { "symbol": "ing", "sample": "听", "pinyin": "tīng", "group": "Mũi", "tip": "Giống 'inh' nhưng mở họng hơn." },
+    { "symbol": "ong", "sample": "中", "pinyin": "zhōng", "group": "Mũi", "tip": "Giống 'ung' tròn môi." },
+    { "symbol": "ian", "sample": "天", "pinyin": "tiān", "group": "Mũi", "tip": "Đọc như 'i-en' (không đọc thành 'i-an')." },
+    { "symbol": "iang", "sample": "想", "pinyin": "xiǎng", "group": "Mũi", "tip": "Lướt 'i' sang 'ang'." },
+    { "symbol": "iong", "sample": "用", "pinyin": "yòng", "group": "Mũi", "tip": "Lướt 'i' sang 'ung' tròn môi." },
+    { "symbol": "uan", "sample": "欢", "pinyin": "huān", "group": "Mũi", "tip": "Giống 'oan' tiếng Việt." },
+    { "symbol": "uang", "sample": "黄", "pinyin": "huáng", "group": "Mũi", "tip": "Giống 'oang' tiếng Việt." },
+    { "symbol": "er", "sample": "二", "pinyin": "èr", "group": "Đặc biệt", "tip": "Đọc 'ơ' đồng thời uốn đầu lưỡi lên." }
+  ],
+  "tones": [
+    { "number": 1, "name": "Thanh 1 (Âm bình)", "mark": "ā", "contour": "55 — Ngang, cao đều", "example": "妈", "pinyin": "mā", "meaning": "mẹ", "color": "sky" },
+    { "number": 2, "name": "Thanh 2 (Dương bình)", "mark": "á", "contour": "35 — Đi lên, như dấu sắc", "example": "麻", "pinyin": "má", "meaning": "cây gai / tê", "color": "emerald" },
+    { "number": 3, "name": "Thanh 3 (Thượng thanh)", "mark": "ǎ", "contour": "214 — Hạ thấp rồi đi lên", "example": "马", "pinyin": "mǎ", "meaning": "con ngựa", "color": "amber" },
+    { "number": 4, "name": "Thanh 4 (Khứ thanh)", "mark": "à", "contour": "51 — Rơi nhanh, dứt khoát", "example": "骂", "pinyin": "mà", "meaning": "mắng", "color": "rose" }
+  ],
+  "toneRules": [
+    { "title": "Biến điệu hai thanh 3 (3 + 3 → 2 + 3)", "desc": "Khi hai thanh 3 đi liền nhau, chữ đầu đọc thành thanh 2.", "example": "你好 (nǐ hǎo → ní hǎo)", "meaning": "Xin chào" },
+    { "title": "Biến điệu của 不 (bù)", "desc": "Trước thanh 4 đọc thành bú; đứng trước thanh 1, 2, 3 giữ nguyên bù.", "example": "不是 (bú shì) / 不好 (bù hǎo)", "meaning": "Không phải / Không tốt" },
+    { "title": "Biến điệu của 一 (yī)", "desc": "Đọc yí trước thanh 4; đọc yì trước thanh 1, 2, 3; đếm số đọc yī.", "example": "一个 (yí gè) / 一起 (yì qǐ)", "meaning": "Một cái / Cùng nhau" },
+    { "title": "Quy tắc đặt dấu thanh", "desc": "Ưu tiên theo thứ tự a → o → e → i/u/ü. Với cặp iu/ui, dấu đặt ở chữ cái sau.", "example": "好 hǎo · 六 liù · 水 shuǐ", "meaning": "Tốt · Sáu · Nước" }
+  ],
+  "toneQuizSets": [
+    [
+      { "hanzi": "妈", "pinyin": "mā", "tone": 1, "meaning": "mẹ" },
+      { "hanzi": "麻", "pinyin": "má", "tone": 2, "meaning": "tê / cây gai" },
+      { "hanzi": "马", "pinyin": "mǎ", "tone": 3, "meaning": "con ngựa" },
+      { "hanzi": "骂", "pinyin": "mà", "tone": 4, "meaning": "mắng" }
+    ],
+    [
+      { "hanzi": "八", "pinyin": "bā", "tone": 1, "meaning": "số tám" },
+      { "hanzi": "拔", "pinyin": "bá", "tone": 2, "meaning": "nhổ, kéo" },
+      { "hanzi": "把", "pinyin": "bǎ", "tone": 3, "meaning": "cầm / lượng từ" },
+      { "hanzi": "爸", "pinyin": "bà", "tone": 4, "meaning": "bố" }
+    ],
+    [
+      { "hanzi": "书", "pinyin": "shū", "tone": 1, "meaning": "sách" },
+      { "hanzi": "熟", "pinyin": "shú", "tone": 2, "meaning": "chín / quen" },
+      { "hanzi": "数", "pinyin": "shǔ", "tone": 3, "meaning": "đếm" },
+      { "hanzi": "树", "pinyin": "shù", "tone": 4, "meaning": "cây" }
+    ],
+    [
+      { "hanzi": "汤", "pinyin": "tāng", "tone": 1, "meaning": "canh" },
+      { "hanzi": "糖", "pinyin": "táng", "tone": 2, "meaning": "đường / kẹo" },
+      { "hanzi": "躺", "pinyin": "tǎng", "tone": 3, "meaning": "nằm" },
+      { "hanzi": "烫", "pinyin": "tàng", "tone": 4, "meaning": "nóng bỏng" }
+    ],
+    [
+      { "hanzi": "诗", "pinyin": "shī", "tone": 1, "meaning": "bài thơ" },
+      { "hanzi": "十", "pinyin": "shí", "tone": 2, "meaning": "số mười" },
+      { "hanzi": "史", "pinyin": "shǐ", "tone": 3, "meaning": "lịch sử" },
+      { "hanzi": "是", "pinyin": "shì", "tone": 4, "meaning": "là" }
+    ]
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "byLevel": {
+    "1": {
+      "grammar": [
+        {
+          "title": "Câu vị ngữ động từ (Chủ ngữ + 是 + Tân ngữ)",
+          "structure": "S + 是 + O",
+          "note": "Dùng để giới thiệu tên, quốc tịch hoặc nghề nghiệp. Phủ định dùng 不是 (bú shì).",
+          "examples": [
+            { "hanzi": "我是越南人。", "pinyin": "Wǒ shì Yuènán rén.", "meaning": "Tôi là người Việt Nam." },
+            { "hanzi": "他不是老师，他是学生。", "pinyin": "Tā bú shì lǎoshī, tā shì xuéshēng.", "meaning": "Anh ấy không phải giáo viên, anh ấy là học sinh." }
+          ]
+        },
+        {
+          "title": "Câu hỏi có/không với 吗",
+          "structure": "Câu trần thuật + 吗？",
+          "note": "Chỉ cần thêm 吗 ở cuối câu khẳng định để biến thành câu hỏi đúng/sai.",
+          "examples": [
+            { "hanzi": "你喜欢喝茶吗？", "pinyin": "Nǐ xǐhuan hē chá ma?", "meaning": "Bạn có thích uống trà không?" },
+            { "hanzi": "明天你去学校吗？", "pinyin": "Míngtiān nǐ qù xuéxiào ma?", "meaning": "Ngày mai bạn có đi trường không?" }
+          ]
+        },
+        {
+          "title": "Trạng ngữ chỉ thời gian và địa điểm",
+          "structure": "S + Thời gian + 在 + Địa điểm + V + O",
+          "note": "Trong tiếng Trung, thời gian và nơi chốn luôn đặt trước động từ chính.",
+          "examples": [
+            { "hanzi": "我今天在家学习汉语。", "pinyin": "Wǒ jīntiān zài jiā xuéxí Hànyǔ.", "meaning": "Hôm nay tôi học tiếng Trung ở nhà." }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "title": "Làm quen buổi đầu (初次见面)",
+          "lines": [
+            { "speaker": "A", "hanzi": "你好！请问你叫什么名字？", "pinyin": "Nǐ hǎo! Qǐngwèn nǐ jiào shénme míngzi?", "meaning": "Xin chào! Xin hỏi bạn tên là gì?" },
+            { "speaker": "B", "hanzi": "你好！我叫明，我是越南人。", "pinyin": "Nǐ hǎo! Wǒ jiào Míng, wǒ shì Yuènán rén.", "meaning": "Chào bạn! Mình tên Minh, mình là người Việt Nam." },
+            { "speaker": "A", "hanzi": "很高兴认识你！你在学习汉语吗？", "pinyin": "Hěn gāoxìng rènshi nǐ! Nǐ zài xuéxí Hànyǔ ma?", "meaning": "Rất vui được quen bạn! Bạn đang học tiếng Trung à?" },
+            { "speaker": "B", "hanzi": "是的，我很喜欢学习汉语。", "pinyin": "Shì de, wǒ hěn xǐhuan xuéxí Hànyǔ.", "meaning": "Đúng rồi, mình rất thích học tiếng Trung." }
+          ]
+        },
+        {
+          "title": "Gọi đồ uống ở quán (点饮料)",
+          "lines": [
+            { "speaker": "A", "hanzi": "你好，你想喝什么？", "pinyin": "Nǐ hǎo, nǐ xiǎng hē shénme?", "meaning": "Chào bạn, bạn muốn uống gì?" },
+            { "speaker": "B", "hanzi": "我想喝一杯热茶，谢谢。", "pinyin": "Wǒ xiǎng hē yì bēi rè chá, xièxie.", "meaning": "Mình muốn uống một cốc trà nóng, cảm ơn." },
+            { "speaker": "A", "hanzi": "好的，请稍等。", "pinyin": "Hǎo de, qǐng shāoděng.", "meaning": "Vâng, xin đợi một chút." }
+          ]
+        }
+      ]
+    },
+    "2": {
+      "grammar": [
+        {
+          "title": "So sánh hơn với 比",
+          "structure": "A + 比 + B + Tính từ (+ 一点儿 / 得多)",
+          "note": "Không dùng 很 trước tính từ khi đã có 比.",
+          "examples": [
+            { "hanzi": "今天比昨天冷得多。", "pinyin": "Jīntiān bǐ zuótiān lěng de duō.", "meaning": "Hôm nay lạnh hơn hôm qua nhiều." },
+            { "hanzi": "坐飞机比坐火车快。", "pinyin": "Zuò fēijī bǐ zuò huǒchē kuài.", "meaning": "Đi máy bay nhanh hơn đi tàu hỏa." }
+          ]
+        },
+        {
+          "title": "Hành động hoàn thành với 了",
+          "structure": "S + V + 了 + (Số lượng) + O",
+          "note": "Nhấn mạnh động tác đã xảy ra hoặc đã hoàn tất.",
+          "examples": [
+            { "hanzi": "我买了一本新书。", "pinyin": "Wǒ mǎi le yì běn xīn shū.", "meaning": "Tôi đã mua một quyển sách mới." },
+            { "hanzi": "他昨晚看了两个小时电影。", "pinyin": "Tā zuówǎn kàn le liǎng gè xiǎoshí diànyǐng.", "meaning": "Tối qua anh ấy đã xem phim hai tiếng." }
+          ]
+        },
+        {
+          "title": "Nhấn mạnh với cấu trúc 是…的",
+          "structure": "S + 是 + [Thời gian / Nơi chốn / Cách thức] + V + 的",
+          "note": "Dùng để nhấn mạnh chi tiết về một sự việc đã xảy ra.",
+          "examples": [
+            { "hanzi": "我是昨天到北京的。", "pinyin": "Wǒ shì zuótiān dào Běijīng de.", "meaning": "Tôi đến Bắc Kinh vào hôm qua." }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "title": "Hỏi thời tiết cuối tuần (周末天气)",
+          "lines": [
+            { "speaker": "A", "hanzi": "明天的天气怎么样？", "pinyin": "Míngtiān de tiānqì zěnmeyàng?", "meaning": "Thời tiết ngày mai thế nào?" },
+            { "speaker": "B", "hanzi": "天气预报说比今天暖和一点儿。", "pinyin": "Tiānqì yùbào shuō bǐ jīntiān nuǎnhuo yìdiǎnr.", "meaning": "Dự báo thời tiết nói ấm hơn hôm nay một chút." },
+            { "speaker": "A", "hanzi": "太好了，我们去公园散步吧！", "pinyin": "Tài hǎo le, wǒmen qù gōngyuán sànbù ba!", "meaning": "Tuyệt quá, chúng mình ra công viên đi dạo nhé!" },
+            { "speaker": "B", "hanzi": "好啊，我是坐地铁去的，你呢？", "pinyin": "Hǎo a, wǒ shì zuò dìtiě qù de, nǐ ne?", "meaning": "Được đấy, mình đi tàu điện ngầm tới, còn bạn?" }
+          ]
+        }
+      ]
+    },
+    "3": {
+      "grammar": [
+        {
+          "title": "Câu chữ 把 (Xử trí tân ngữ)",
+          "structure": "S + 把 + O + V + Thành phần khác",
+          "note": "Nhấn mạnh tác động làm thay đổi vị trí hoặc trạng thái của sự vật.",
+          "examples": [
+            { "hanzi": "请把作业放在桌子上。", "pinyin": "Qǐng bǎ zuòyè fàng zài zhuōzi shàng.", "meaning": "Làm ơn đặt bài tập lên bàn." },
+            { "hanzi": "我把房间打扫干净了。", "pinyin": "Wǒ bǎ fángjiān dǎsǎo gānjìng le.", "meaning": "Tôi đã dọn dẹp phòng sạch sẽ rồi." }
+          ]
+        },
+        {
+          "title": "Câu nhân quả với 因为…所以…",
+          "structure": "因为 + Nguyên nhân, 所以 + Kết quả",
+          "note": "Diễn đạt quan hệ nhân quả rõ ràng, tự nhiên.",
+          "examples": [
+            { "hanzi": "因为下大雨，所以比赛取消了。", "pinyin": "Yīnwèi xià dàyǔ, suǒyǐ bǐsài qǔxiāo le.", "meaning": "Vì trời mưa to nên trận đấu đã bị hủy." }
+          ]
+        },
+        {
+          "title": "Câu bị động với 被",
+          "structure": "O + 被 + (S) + V + Thành phần khác",
+          "note": "Thường dùng cho sự việc mang tính bất ngờ hoặc không mong muốn.",
+          "examples": [
+            { "hanzi": "我的手机被弟弟拿走了。", "pinyin": "Wǒ de shǒujī bèi dìdi ná zǒu le.", "meaning": "Điện thoại của tôi bị em trai lấy đi rồi." }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "title": "Chuẩn bị chuyển nhà (准备搬家)",
+          "lines": [
+            { "speaker": "A", "hanzi": "你把重要的文件都装好了吗？", "pinyin": "Nǐ bǎ zhòngyào de wénjiàn dōu zhuāng hǎo le ma?", "meaning": "Bạn đã cất gọn hết tài liệu quan trọng chưa?" },
+            { "speaker": "B", "hanzi": "装好了，不过桌上的电脑还没收拾。", "pinyin": "Zhuāng hǎo le, búguò zhuō shàng de diànnǎo hái méi shōushi.", "meaning": "Xong rồi, nhưng máy tính trên bàn vẫn chưa thu dọn." },
+            { "speaker": "A", "hanzi": "因为公司离新家更近，以后上班就方便多了。", "pinyin": "Yīnwèi gōngsī lí xīn jiā gèng jìn, yǐhòu shàngbān jiù fāngbiàn duō le.", "meaning": "Vì công ty gần nhà mới hơn, sau này đi làm tiện hơn nhiều." }
+          ]
+        }
+      ]
+    },
+    "4": {
+      "grammar": [
+        {
+          "title": "Cấu trúc 不但…而且… (Không những… mà còn…)",
+          "structure": "S + 不但…，而且…",
+          "note": "Nối hai vế câu mang nghĩa tăng tiến. Chủ ngữ giống nhau thì đặt trước 不但.",
+          "examples": [
+            { "hanzi": "这家餐厅不但菜好吃，而且服务也很热情。", "pinyin": "Zhè jiā cāntīng búdàn cài hǎochī, érqiě fúwù yě hěn rèqíng.", "meaning": "Nhà hàng này không những món ăn ngon mà phục vụ cũng rất nhiệt tình." }
+          ]
+        },
+        {
+          "title": "Cấu trúc 尽管…但是… (Mặc dù… nhưng…)",
+          "structure": "尽管 + Mệnh đề 1，但是/还是 + Mệnh đề 2",
+          "note": "Mức độ trang trọng hơn 虽然…但是….",
+          "examples": [
+            { "hanzi": "尽管任务很重，我们还是按时完成了。", "pinyin": "Jǐnguǎn rènwù hěn zhòng, wǒmen háishì ànshí wánchéng le.", "meaning": "Dù nhiệm vụ rất nặng, chúng tôi vẫn hoàn thành đúng hạn." }
+          ]
+        },
+        {
+          "title": "Liên từ 因此 / 不过 / 甚至",
+          "structure": "A，因此 B (vì vậy) · 甚至 (thậm chí)",
+          "note": "Giúp bài nói và bài viết HSK 4 mạch lạc, giàu sắc thái hơn.",
+          "examples": [
+            { "hanzi": "他每天坚持练习，甚至周末也不休息。", "pinyin": "Tā měitiān jiānchí liànxí, shènzhì zhōumò yě bù xiūxi.", "meaning": "Anh ấy kiên trì luyện tập mỗi ngày, thậm chí cuối tuần cũng không nghỉ." }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "title": "Bàn về thói quen đọc sách (谈阅读习惯)",
+          "lines": [
+            { "speaker": "A", "hanzi": "你平时这么忙，怎么还能坚持每天看书呢？", "pinyin": "Nǐ píngshí zhème máng, zěnme hái néng jiānchí měitiān kànshū ne?", "meaning": "Bình thường bạn bận như vậy, sao vẫn kiên trì đọc sách mỗi ngày được?" },
+            { "speaker": "B", "hanzi": "阅读不但能开阔眼界，而且能让我在睡前放松心情。", "pinyin": "Yuèdú búdàn néng kāikuò yǎnjiè, érqiě néng ràng wǒ zài shuìqián fàngsōng xīnqíng.", "meaning": "Đọc sách không những mở mang tầm mắt mà còn giúp mình thư giãn trước khi ngủ." },
+            { "speaker": "A", "hanzi": "尽管我也很想读，但是一拿起手机就停不下来。", "pinyin": "Jǐnguǎn wǒ yě hěn xiǎng dú, dànshì yì náqǐ shǒujī jiù tíng bù xiàlái.", "meaning": "Dù mình cũng rất muốn đọc, nhưng cứ cầm điện thoại lên là không dứt ra được." },
+            { "speaker": "B", "hanzi": "你可以先从每天十五分钟开始，慢慢就会养成习惯。", "pinyin": "Nǐ kěyǐ xiān cóng měitiān shíwǔ fēnzhōng kāishǐ, mànmàn jiù huì yǎngchéng xíguàn.", "meaning": "Bạn có thể bắt đầu từ 15 phút mỗi ngày, dần dần sẽ thành thói quen." }
+          ]
+        }
+      ]
+    }
+  },
+  "reorderDrills": [
+    { "level": 1, "words": ["我", "是", "越南", "人"], "answer": "我是越南人", "pinyin": "Wǒ shì Yuènán rén", "meaning": "Tôi là người Việt Nam" },
+    { "level": 1, "words": ["今天", "我", "在", "家", "学习"], "answer": "今天我在家学习", "pinyin": "Jīntiān wǒ zài jiā xuéxí", "meaning": "Hôm nay tôi học ở nhà" },
+    { "level": 1, "words": ["你", "喜欢", "喝", "茶", "吗"], "answer": "你喜欢喝茶吗", "pinyin": "Nǐ xǐhuan hē chá ma", "meaning": "Bạn có thích uống trà không" },
+    { "level": 2, "words": ["今天", "比", "昨天", "冷", "得多"], "answer": "今天比昨天冷得多", "pinyin": "Jīntiān bǐ zuótiān lěng de duō", "meaning": "Hôm nay lạnh hơn hôm qua nhiều" },
+    { "level": 2, "words": ["他", "买了", "一本", "新书"], "answer": "他买了一本新书", "pinyin": "Tā mǎi le yì běn xīn shū", "meaning": "Anh ấy đã mua một quyển sách mới" },
+    { "level": 3, "words": ["请", "把", "作业", "放在", "桌上"], "answer": "请把作业放在桌上", "pinyin": "Qǐng bǎ zuòyè fàng zài zhuō shàng", "meaning": "Hãy đặt bài tập lên bàn" },
+    { "level": 3, "words": ["因为", "下雨", "所以", "我们", "没去"], "answer": "因为下雨所以我们没去", "pinyin": "Yīnwèi xiàyǔ suǒyǐ wǒmen méi qù", "meaning": "Vì trời mưa nên chúng tôi không đi" },
+    { "level": 4, "words": ["他", "不但", "聪明", "而且", "努力"], "answer": "他不但聪明而且努力", "pinyin": "Tā búdàn cōngming érqiě nǔlì", "meaning": "Anh ấy không những thông minh mà còn chăm chỉ" }
+  ],
+  "speakingPrompts": [
+    { "level": 1, "prompt": "Giới thiệu bản thân (tên, quốc tịch, sở thích).", "target": "你好，我叫明，我是越南人，我喜欢学习汉语。", "pinyin": "Nǐ hǎo, wǒ jiào Míng, wǒ shì Yuènán rén, wǒ xǐhuan xuéxí Hànyǔ." },
+    { "level": 1, "prompt": "Nói hôm nay bạn muốn ăn hoặc uống gì.", "target": "今天我想喝一杯热茶，吃一点儿米饭。", "pinyin": "Jīntiān wǒ xiǎng hē yì bēi rè chá, chī yìdiǎnr mǐfàn." },
+    { "level": 2, "prompt": "So sánh thời tiết hôm nay và hôm qua.", "target": "今天的天气比昨天暖和一点儿。", "pinyin": "Jīntiān de tiānqì bǐ zuótiān nuǎnhuo yìdiǎnr." },
+    { "level": 3, "prompt": "Kể một thói quen tốt của bạn mỗi sáng.", "target": "我每天早上七点起床，然后去公园跑步。", "pinyin": "Wǒ měitiān zǎoshang qī diǎn qǐchuáng, ránhòu qù gōngyuán pǎobù." },
+    { "level": 4, "prompt": "Nêu lý do bạn học tiếng Trung.", "target": "学习汉语不但能了解中国文化，而且对工作也很有帮助。", "pinyin": "Xuéxí Hànyǔ búdàn néng liǎojiě Zhōngguó wénhuà, érqiě duì gōngzuò yě hěn yǒu bāngzhù." }
+  ],
+  "mockTest": [
+    { "level": 1, "type": "Đọc hiểu", "question": "“你是越南人吗？” — Câu trả lời phù hợp nhất là:", "audioText": "你是越南人吗？", "options": ["是，我是越南人。", "谢谢你。", "明天见。", "我喝水。"], "answer": 0, "explain": "Câu hỏi có/không bằng 吗 hỏi quốc tịch, nên trả lời 是，我是越南人。" },
+    { "level": 1, "type": "Từ vựng", "question": "Nghĩa của từ “老师” (lǎoshī) là gì?", "audioText": "老师", "options": ["Học sinh", "Giáo viên", "Bác sĩ", "Bạn bè"], "answer": 1, "explain": "老师 (lǎoshī) có nghĩa là giáo viên, thầy/cô giáo." },
+    { "level": 1, "type": "Nghe hiểu", "question": "Nghe âm thanh và chọn đúng chữ Hán:", "audioText": "谢谢", "options": ["再见", "对不起", "谢谢", "没关系"], "answer": 2, "explain": "谢谢 (xièxie) nghĩa là cảm ơn." },
+    { "level": 2, "type": "Ngữ pháp", "question": "Chọn câu đúng ngữ pháp để so sánh hơn:", "audioText": "今天比昨天冷。", "options": ["今天很比昨天冷。", "今天比昨天冷。", "今天比昨天很冷。", "昨天冷比今天。"], "answer": 1, "explain": "Mẫu so sánh A + 比 + B + Tính từ không đi kèm 很." },
+    { "level": 2, "type": "Từ vựng", "question": "Chọn lượng từ đúng: 我买了三___书。", "audioText": "我买了三本书。", "options": ["杯", "只", "本", "件"], "answer": 2, "explain": "本 (běn) là lượng từ chuẩn dùng cho sách vở." },
+    { "level": 2, "type": "Đọc hiểu", "question": "“我是坐地铁来的。” nhấn mạnh điều gì?", "audioText": "我是坐地铁来的。", "options": ["Thời gian đến", "Phương tiện đến", "Mục đích đến", "Người đi cùng"], "answer": 1, "explain": "Cấu trúc 是…的 đặt quanh 坐地铁 nên nhấn mạnh phương tiện (đi tàu điện ngầm)." },
+    { "level": 3, "type": "Ngữ pháp", "question": "Hoàn thành câu chữ 把: 请___窗户打开。", "audioText": "请把窗户打开。", "options": ["被", "比", "把", "从"], "answer": 2, "explain": "Câu xử trí tân ngữ dùng 把: 请把窗户打开 (Hãy mở cửa sổ ra)." },
+    { "level": 3, "type": "Ngữ pháp", "question": "“因为下大雨，___比赛取消了。”", "audioText": "因为下大雨，所以比赛取消了。", "options": ["但是", "虽然", "所以", "如果"], "answer": 2, "explain": "Cặp liên từ nhân quả chuẩn là 因为…所以… (vì… nên…)." },
+    { "level": 4, "type": "Ngữ pháp", "question": "“他___汉语说得好，而且写得也很漂亮。”", "audioText": "他不但汉语说得好，而且写得也很漂亮。", "options": ["尽管", "不但", "否则", "于是"], "answer": 1, "explain": "Cặp tăng tiến 不但…而且… (không những… mà còn…)." },
+    { "level": 4, "type": "Đọc hiểu", "question": "Từ “坚持” (jiānchí) trong câu “坚持每天阅读” nghĩa là:", "audioText": "坚持每天阅读", "options": ["Từ bỏ", "Kiên trì", "Trì hoãn", "Thay đổi"], "answer": 1, "explain": "坚持 (jiānchí) có nghĩa là kiên trì, bền bỉ duy trì." }
+  ],
+  "resources": [
+    { "name": "Mandarin Bean", "url": "https://mandarinbean.com/", "desc": "Bài đọc phân cấp HSK 1–6 kèm audio chậm, pinyin bật/tắt và bản dịch.", "tag": "Đọc & Nghe" },
+    { "name": "Du Chinese", "url": "https://www.duchinese.net/", "desc": "Truyện ngắn tiếng Trung thực tế, luyện đọc lướt và nghe hiểu theo cấp độ.", "tag": "Đọc hiểu" },
+    { "name": "TeaTime Chinese", "url": "https://teatimechinese.com/", "desc": "Podcast tiếng Trung tự nhiên, có transcript giúp luyện nghe sâu.", "tag": "Nghe / Podcast" },
+    { "name": "Purple Culture PDF", "url": "https://www.purpleculture.net/chinese-practice-sheet/", "desc": "Tạo phiếu luyện viết chữ Hán (ô Mễ/Điền) in PDF miễn phí theo thứ tự nét.", "tag": "Tập viết PDF" },
+    { "name": "ChineseTest.cn", "url": "https://www.chinesetest.cn/", "desc": "Cổng đăng ký thi HSK chính thức và xem cấu trúc đề, lịch thi toàn cầu.", "tag": "Thi chính thức" }
+  ],
+  "playlists": [
+    { "title": "HSK 1 — Luyện nghe & Shadowing", "listId": "PLRyt9QFQRgo3hWj2uUfodKm_VSHRSDQXm", "url": "https://www.youtube.com/playlist?list=PLRyt9QFQRgo3hWj2uUfodKm_VSHRSDQXm", "desc": "Luyện nghe và nhại theo tốc độ chậm cho người mới bắt đầu." },
+    { "title": "HSK 2 — Luyện nghe thực hành", "listId": "PLRyt9QFQRgo02T80PGm7WZg-t0DX-xxR7", "url": "https://www.youtube.com/playlist?list=PLRyt9QFQRgo02T80PGm7WZg-t0DX-xxR7", "desc": "Bài nghe hội thoại và câu hỏi ngắn cấp độ HSK 2." },
+    { "title": "HSK 3 — Đề nghe chính thức", "listId": "PLBILrnmnFOm7OEZ0uUBRkkkIgxalV-gg1", "url": "https://www.youtube.com/playlist?list=PLBILrnmnFOm7OEZ0uUBRkkkIgxalV-gg1", "desc": "Tuyển tập đề thi và bài nghe HSK 3 bám sát cấu trúc thi." },
+    { "title": "HSK 4 — Luyện nghe đề thi", "listId": "PLRyt9QFQRgo0NRCLoKB-VShSbVBnGJgpF", "url": "https://www.youtube.com/playlist?list=PLRyt9QFQRgo0NRCLoKB-VShSbVBnGJgpF", "desc": "Luyện nghe hiểu đoạn hội thoại và bài nói dài HSK 4." }
+  ]
+}

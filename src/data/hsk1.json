@@ -1,0 +1,3201 @@
+{
+  "level": 1,
+  "standard": "HSK 3.0",
+  "source": "drkameleon/complete-hsk-vocabulary",
+  "totalWords": 506,
+  "wordsPerLesson": 20,
+  "lessons": [
+    {
+      "lesson": 1,
+      "title": "Bài 1",
+      "words": [
+        {
+          "hanzi": "爱",
+          "pinyin": "ài",
+          "meaning": "to love; to be fond of; to like; affection; to be inclined (to do sth); to tend to (happen)",
+          "level": 1
+        },
+        {
+          "hanzi": "爱好",
+          "pinyin": "ài hào",
+          "meaning": "to like; to be fond of; to take pleasure in; to be keen on; interest; hobby",
+          "level": 1
+        },
+        {
+          "hanzi": "八",
+          "pinyin": "bā",
+          "meaning": "eight; 8",
+          "level": 1
+        },
+        {
+          "hanzi": "爸",
+          "pinyin": "bà",
+          "meaning": "father; dad; pa",
+          "level": 1
+        },
+        {
+          "hanzi": "爸爸",
+          "pinyin": "bà ba",
+          "meaning": "(coll.) father; dad",
+          "level": 1
+        },
+        {
+          "hanzi": "吧",
+          "pinyin": "bā",
+          "meaning": "bar (loanword) (serving drinks, or providing Internet access etc); to puff (on a pipe etc); (onom.) bang",
+          "level": 1
+        },
+        {
+          "hanzi": "白",
+          "pinyin": "Bái",
+          "meaning": "surname Bai",
+          "level": 1
+        },
+        {
+          "hanzi": "白天",
+          "pinyin": "bái tiān",
+          "meaning": "daytime; during the day; day",
+          "level": 1
+        },
+        {
+          "hanzi": "百",
+          "pinyin": "Bǎi",
+          "meaning": "surname Bai",
+          "level": 1
+        },
+        {
+          "hanzi": "班",
+          "pinyin": "Bān",
+          "meaning": "surname Ban",
+          "level": 1
+        },
+        {
+          "hanzi": "半",
+          "pinyin": "bàn",
+          "meaning": "half; semi-; incomplete",
+          "level": 1
+        },
+        {
+          "hanzi": "半年",
+          "pinyin": "bàn nián",
+          "meaning": "half a year",
+          "level": 1
+        },
+        {
+          "hanzi": "半天",
+          "pinyin": "bàn tiān",
+          "meaning": "half of the day; a long time; quite a while",
+          "level": 1
+        },
+        {
+          "hanzi": "帮",
+          "pinyin": "bāng",
+          "meaning": "old variant of 帮",
+          "level": 1
+        },
+        {
+          "hanzi": "帮忙",
+          "pinyin": "bāng máng",
+          "meaning": "to help; to lend a hand; to do a favor",
+          "level": 1
+        },
+        {
+          "hanzi": "包",
+          "pinyin": "Bāo",
+          "meaning": "surname Bao",
+          "level": 1
+        },
+        {
+          "hanzi": "包子",
+          "pinyin": "bāo zi",
+          "meaning": "bao (steamed stuffed bun)",
+          "level": 1
+        },
+        {
+          "hanzi": "杯",
+          "pinyin": "bēi",
+          "meaning": "cup; trophy cup; classifier for certain containers of liquids: glass, cup",
+          "level": 1
+        },
+        {
+          "hanzi": "杯子",
+          "pinyin": "bēi zi",
+          "meaning": "cup; glass",
+          "level": 1
+        },
+        {
+          "hanzi": "北",
+          "pinyin": "běi",
+          "meaning": "north; (classical) to be defeated",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "lesson": 2,
+      "title": "Bài 2",
+      "words": [
+        {
+          "hanzi": "北边",
+          "pinyin": "běi biān",
+          "meaning": "north; north side; northern part",
+          "level": 1
+        },
+        {
+          "hanzi": "北京",
+          "pinyin": "Běi jīng",
+          "meaning": "Beijing, capital of the People's Republic of China",
+          "level": 1
+        },
+        {
+          "hanzi": "本",
+          "pinyin": "běn",
+          "meaning": "root; stem; origin",
+          "level": 1
+        },
+        {
+          "hanzi": "本子",
+          "pinyin": "běn zi",
+          "meaning": "book; notebook; Japanese-style self-published comic (esp. an erotic one), aka \"dōjinshi\"",
+          "level": 1
+        },
+        {
+          "hanzi": "比",
+          "pinyin": "Bǐ",
+          "meaning": "Belgium; Belgian; abbr. for 比利时",
+          "level": 1
+        },
+        {
+          "hanzi": "别",
+          "pinyin": "Bié",
+          "meaning": "surname Bie",
+          "level": 1
+        },
+        {
+          "hanzi": "别的",
+          "pinyin": "bié de",
+          "meaning": "else; other",
+          "level": 1
+        },
+        {
+          "hanzi": "别人",
+          "pinyin": "bié ren",
+          "meaning": "other people; others; other person",
+          "level": 1
+        },
+        {
+          "hanzi": "病",
+          "pinyin": "bìng",
+          "meaning": "illness; disease; to fall ill",
+          "level": 1
+        },
+        {
+          "hanzi": "病人",
+          "pinyin": "bìng rén",
+          "meaning": "sick person; patient; invalid",
+          "level": 1
+        },
+        {
+          "hanzi": "不",
+          "pinyin": "bù",
+          "meaning": "no; not so; (bound form) not; un-",
+          "level": 1
+        },
+        {
+          "hanzi": "不大",
+          "pinyin": "bù dà",
+          "meaning": "not very; not too; not often",
+          "level": 1
+        },
+        {
+          "hanzi": "不对",
+          "pinyin": "bù duì",
+          "meaning": "incorrect; wrong; amiss",
+          "level": 1
+        },
+        {
+          "hanzi": "不客气",
+          "pinyin": "bù kè qi",
+          "meaning": "you're welcome; don't mention it; impolite",
+          "level": 1
+        },
+        {
+          "hanzi": "不用",
+          "pinyin": "bù yòng",
+          "meaning": "need not",
+          "level": 1
+        },
+        {
+          "hanzi": "菜",
+          "pinyin": "cài",
+          "meaning": "dish (type of food); vegetable; cuisine",
+          "level": 1
+        },
+        {
+          "hanzi": "茶",
+          "pinyin": "chá",
+          "meaning": "tea; tea plant",
+          "level": 1
+        },
+        {
+          "hanzi": "差",
+          "pinyin": "chā",
+          "meaning": "difference; discrepancy; (math.) difference (amount remaining after a subtraction); (literary) a little; somewhat; slightly",
+          "level": 1
+        },
+        {
+          "hanzi": "常",
+          "pinyin": "Cháng",
+          "meaning": "surname Chang",
+          "level": 1
+        },
+        {
+          "hanzi": "常常",
+          "pinyin": "cháng cháng",
+          "meaning": "frequently; often",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "lesson": 3,
+      "title": "Bài 3",
+      "words": [
+        {
+          "hanzi": "唱",
+          "pinyin": "chàng",
+          "meaning": "to sing; to call loudly; to chant",
+          "level": 1
+        },
+        {
+          "hanzi": "唱歌",
+          "pinyin": "chàng gē",
+          "meaning": "to sing a song",
+          "level": 1
+        },
+        {
+          "hanzi": "车",
+          "pinyin": "Chē",
+          "meaning": "surname Che",
+          "level": 1
+        },
+        {
+          "hanzi": "车票",
+          "pinyin": "chē piào",
+          "meaning": "ticket (for a bus or train)",
+          "level": 1
+        },
+        {
+          "hanzi": "车上",
+          "pinyin": "chē shàng",
+          "meaning": "Car",
+          "level": 1
+        },
+        {
+          "hanzi": "车站",
+          "pinyin": "chē zhàn",
+          "meaning": "rail station; bus stop",
+          "level": 1
+        },
+        {
+          "hanzi": "吃",
+          "pinyin": "chī",
+          "meaning": "to eat; to consume; to eat at (a cafeteria etc); to eradicate; to destroy",
+          "level": 1
+        },
+        {
+          "hanzi": "吃饭",
+          "pinyin": "chī fàn",
+          "meaning": "to have a meal; to eat; to make a living",
+          "level": 1
+        },
+        {
+          "hanzi": "出",
+          "pinyin": "chū",
+          "meaning": "to go out; to come out; to occur",
+          "level": 1
+        },
+        {
+          "hanzi": "出来",
+          "pinyin": "chū lái",
+          "meaning": "to come out; to appear; to arise",
+          "level": 1
+        },
+        {
+          "hanzi": "出去",
+          "pinyin": "chū qù",
+          "meaning": "to go out",
+          "level": 1
+        },
+        {
+          "hanzi": "穿",
+          "pinyin": "chuān",
+          "meaning": "to wear; to put on; to dress",
+          "level": 1
+        },
+        {
+          "hanzi": "床",
+          "pinyin": "chuáng",
+          "meaning": "bed; couch; classifier for beds",
+          "level": 1
+        },
+        {
+          "hanzi": "次",
+          "pinyin": "cì",
+          "meaning": "next in sequence; second; the second (day, time etc)",
+          "level": 1
+        },
+        {
+          "hanzi": "从",
+          "pinyin": "cóng",
+          "meaning": "variant of 从",
+          "level": 1
+        },
+        {
+          "hanzi": "错",
+          "pinyin": "Cuò",
+          "meaning": "surname Cuo",
+          "level": 1
+        },
+        {
+          "hanzi": "打",
+          "pinyin": "dá",
+          "meaning": "dozen (loanword)",
+          "level": 1
+        },
+        {
+          "hanzi": "打车",
+          "pinyin": "dǎ chē",
+          "meaning": "to take a taxi (in town); to hitch a lift",
+          "level": 1
+        },
+        {
+          "hanzi": "打电话",
+          "pinyin": "dǎ diàn huà",
+          "meaning": "to make a telephone call",
+          "level": 1
+        },
+        {
+          "hanzi": "打开",
+          "pinyin": "dǎ kāi",
+          "meaning": "to open; to show (a ticket); to turn on",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "lesson": 4,
+      "title": "Bài 4",
+      "words": [
+        {
+          "hanzi": "打球",
+          "pinyin": "dǎ qiú",
+          "meaning": "to play ball; to play with a ball",
+          "level": 1
+        },
+        {
+          "hanzi": "大",
+          "pinyin": "dà",
+          "meaning": "big; large; great; older (than another person); eldest (as in 姐)",
+          "level": 1
+        },
+        {
+          "hanzi": "大学",
+          "pinyin": "Dà xué",
+          "meaning": "the Great Learning, one of the Four Books 四书 in Confucianism",
+          "level": 1
+        },
+        {
+          "hanzi": "大学生",
+          "pinyin": "dà xué shēng",
+          "meaning": "university student; college student",
+          "level": 1
+        },
+        {
+          "hanzi": "到",
+          "pinyin": "dào",
+          "meaning": "to reach; to arrive; to leave for; to go to; to (a place); until (a time); up to (a point)",
+          "level": 1
+        },
+        {
+          "hanzi": "地",
+          "pinyin": "de",
+          "meaning": "-ly; structural particle: used before a verb or adjective, linking it to preceding modifying adverbial adjunct",
+          "level": 1
+        },
+        {
+          "hanzi": "地点",
+          "pinyin": "dì diǎn",
+          "meaning": "place; site; location",
+          "level": 1
+        },
+        {
+          "hanzi": "地方",
+          "pinyin": "dì fāng",
+          "meaning": "region; regional (away from the central administration); local",
+          "level": 1
+        },
+        {
+          "hanzi": "地上",
+          "pinyin": "dì shang",
+          "meaning": "on the ground; on the floor",
+          "level": 1
+        },
+        {
+          "hanzi": "地图",
+          "pinyin": "dì tú",
+          "meaning": "map",
+          "level": 1
+        },
+        {
+          "hanzi": "的",
+          "pinyin": "de",
+          "meaning": "of; ~'s (possessive particle); (used after an attribute); (used to form a nominal expression)",
+          "level": 1
+        },
+        {
+          "hanzi": "得到",
+          "pinyin": "dé dào",
+          "meaning": "to get; to obtain; to receive",
+          "level": 1
+        },
+        {
+          "hanzi": "等",
+          "pinyin": "děng",
+          "meaning": "class; rank; grade",
+          "level": 1
+        },
+        {
+          "hanzi": "弟",
+          "pinyin": "dì",
+          "meaning": "younger brother; junior male; I (modest word in letter)",
+          "level": 1
+        },
+        {
+          "hanzi": "弟弟",
+          "pinyin": "dì di",
+          "meaning": "younger brother",
+          "level": 1
+        },
+        {
+          "hanzi": "第",
+          "pinyin": "dì",
+          "meaning": "(prefix indicating ordinal number, as in 六 \"sixth\"); (literary) grades in which successful candidates in the imperial examinations were placed; (old) residence of a high official",
+          "level": 1
+        },
+        {
+          "hanzi": "第二",
+          "pinyin": "dì èr",
+          "meaning": "second; number two; next",
+          "level": 1
+        },
+        {
+          "hanzi": "点",
+          "pinyin": "diǎn",
+          "meaning": "point; dot; drop",
+          "level": 1
+        },
+        {
+          "hanzi": "电",
+          "pinyin": "diàn",
+          "meaning": "lightning; electricity; electric (bound form)",
+          "level": 1
+        },
+        {
+          "hanzi": "电话",
+          "pinyin": "diàn huà",
+          "meaning": "telephone; phone call; phone number",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "lesson": 5,
+      "title": "Bài 5",
+      "words": [
+        {
+          "hanzi": "电脑",
+          "pinyin": "diàn nǎo",
+          "meaning": "computer",
+          "level": 1
+        },
+        {
+          "hanzi": "电视",
+          "pinyin": "diàn shì",
+          "meaning": "television; TV",
+          "level": 1
+        },
+        {
+          "hanzi": "电视机",
+          "pinyin": "diàn shì jī",
+          "meaning": "television set",
+          "level": 1
+        },
+        {
+          "hanzi": "电影",
+          "pinyin": "diàn yǐng",
+          "meaning": "movie; film",
+          "level": 1
+        },
+        {
+          "hanzi": "电影院",
+          "pinyin": "diàn yǐng yuàn",
+          "meaning": "cinema; movie theater",
+          "level": 1
+        },
+        {
+          "hanzi": "东",
+          "pinyin": "Dōng",
+          "meaning": "surname Dong",
+          "level": 1
+        },
+        {
+          "hanzi": "东边",
+          "pinyin": "dōng bian",
+          "meaning": "east; east side; eastern part",
+          "level": 1
+        },
+        {
+          "hanzi": "东西",
+          "pinyin": "dōng xī",
+          "meaning": "east and west",
+          "level": 1
+        },
+        {
+          "hanzi": "动",
+          "pinyin": "dòng",
+          "meaning": "(of sth) to move; to set in movement; to displace",
+          "level": 1
+        },
+        {
+          "hanzi": "动作",
+          "pinyin": "dòng zuò",
+          "meaning": "movement; motion; action; to act; to move",
+          "level": 1
+        },
+        {
+          "hanzi": "都",
+          "pinyin": "Dū",
+          "meaning": "surname Du",
+          "level": 1
+        },
+        {
+          "hanzi": "读",
+          "pinyin": "dòu",
+          "meaning": "comma; phrase marked by pause",
+          "level": 1
+        },
+        {
+          "hanzi": "读书",
+          "pinyin": "dú shū",
+          "meaning": "to read a book; to study; to attend school",
+          "level": 1
+        },
+        {
+          "hanzi": "对",
+          "pinyin": "duì",
+          "meaning": "right; correct; towards; at; for; concerning; regarding",
+          "level": 1
+        },
+        {
+          "hanzi": "对不起",
+          "pinyin": "duì bu qǐ",
+          "meaning": "I'm sorry; excuse me; I beg your pardon; to let (sb) down; to disappoint",
+          "level": 1
+        },
+        {
+          "hanzi": "多",
+          "pinyin": "duō",
+          "meaning": "many; much; too many; in excess; (after a numeral) ... odd",
+          "level": 1
+        },
+        {
+          "hanzi": "多少",
+          "pinyin": "duō shǎo",
+          "meaning": "number; amount; somewhat",
+          "level": 1
+        },
+        {
+          "hanzi": "饿",
+          "pinyin": "è",
+          "meaning": "to be hungry; hungry; to starve (sb)",
+          "level": 1
+        },
+        {
+          "hanzi": "儿子",
+          "pinyin": "ér zi",
+          "meaning": "son",
+          "level": 1
+        },
+        {
+          "hanzi": "二",
+          "pinyin": "èr",
+          "meaning": "two; 2; (Beijing dialect) stupid",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "lesson": 6,
+      "title": "Bài 6",
+      "words": [
+        {
+          "hanzi": "饭",
+          "pinyin": "fàn",
+          "meaning": "cooked rice; meal; (loanword) fan",
+          "level": 1
+        },
+        {
+          "hanzi": "饭店",
+          "pinyin": "fàn diàn",
+          "meaning": "restaurant; hotel",
+          "level": 1
+        },
+        {
+          "hanzi": "房间",
+          "pinyin": "fáng jiān",
+          "meaning": "room",
+          "level": 1
+        },
+        {
+          "hanzi": "房子",
+          "pinyin": "fáng zi",
+          "meaning": "house; building (single- or two-story); apartment",
+          "level": 1
+        },
+        {
+          "hanzi": "放",
+          "pinyin": "fàng",
+          "meaning": "to put; to place; to release",
+          "level": 1
+        },
+        {
+          "hanzi": "放假",
+          "pinyin": "fàng jià",
+          "meaning": "to have a holiday or vacation",
+          "level": 1
+        },
+        {
+          "hanzi": "放学",
+          "pinyin": "fàng xué",
+          "meaning": "to dismiss students at the end of the school day",
+          "level": 1
+        },
+        {
+          "hanzi": "飞",
+          "pinyin": "fēi",
+          "meaning": "to fly",
+          "level": 1
+        },
+        {
+          "hanzi": "飞机",
+          "pinyin": "fēi jī",
+          "meaning": "airplane",
+          "level": 1
+        },
+        {
+          "hanzi": "非常",
+          "pinyin": "fēi cháng",
+          "meaning": "very; really; unusual; extraordinary",
+          "level": 1
+        },
+        {
+          "hanzi": "分",
+          "pinyin": "fēn",
+          "meaning": "to divide; to separate; to distribute; to allocate; to distinguish (good and bad)",
+          "level": 1
+        },
+        {
+          "hanzi": "风",
+          "pinyin": "fēng",
+          "meaning": "wind; news; style",
+          "level": 1
+        },
+        {
+          "hanzi": "干",
+          "pinyin": "gān",
+          "meaning": "old variant of 干",
+          "level": 1
+        },
+        {
+          "hanzi": "干净",
+          "pinyin": "gān jìng",
+          "meaning": "clean; neat",
+          "level": 1
+        },
+        {
+          "hanzi": "干什么",
+          "pinyin": "gàn shén me",
+          "meaning": "what are you doing?; what's he up to?",
+          "level": 1
+        },
+        {
+          "hanzi": "高",
+          "pinyin": "Gāo",
+          "meaning": "surname Gao",
+          "level": 1
+        },
+        {
+          "hanzi": "高兴",
+          "pinyin": "gāo xìng",
+          "meaning": "happy; glad; willing (to do sth)",
+          "level": 1
+        },
+        {
+          "hanzi": "告诉",
+          "pinyin": "gào sù",
+          "meaning": "to press charges; to file a complaint",
+          "level": 1
+        },
+        {
+          "hanzi": "哥",
+          "pinyin": "gē",
+          "meaning": "elder brother",
+          "level": 1
+        },
+        {
+          "hanzi": "哥哥",
+          "pinyin": "gē ge",
+          "meaning": "older brother",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "lesson": 7,
+      "title": "Bài 7",
+      "words": [
+        {
+          "hanzi": "歌",
+          "pinyin": "gē",
+          "meaning": "song; to sing",
+          "level": 1
+        },
+        {
+          "hanzi": "个",
+          "pinyin": "gě",
+          "meaning": "used in 自个儿",
+          "level": 1
+        },
+        {
+          "hanzi": "给",
+          "pinyin": "gěi",
+          "meaning": "to; for; for the benefit of",
+          "level": 1
+        },
+        {
+          "hanzi": "跟",
+          "pinyin": "gēn",
+          "meaning": "heel; to follow closely; to go with",
+          "level": 1
+        },
+        {
+          "hanzi": "工人",
+          "pinyin": "gōng rén",
+          "meaning": "worker",
+          "level": 1
+        },
+        {
+          "hanzi": "工作",
+          "pinyin": "gōng zuò",
+          "meaning": "to work; (of a machine) to operate; job",
+          "level": 1
+        },
+        {
+          "hanzi": "关",
+          "pinyin": "Guān",
+          "meaning": "surname Guan",
+          "level": 1
+        },
+        {
+          "hanzi": "关上",
+          "pinyin": "guān shàng",
+          "meaning": "to close (a door); to turn off (light, electrical equipment etc)",
+          "level": 1
+        },
+        {
+          "hanzi": "贵",
+          "pinyin": "guì",
+          "meaning": "expensive; noble; precious",
+          "level": 1
+        },
+        {
+          "hanzi": "国",
+          "pinyin": "Guó",
+          "meaning": "surname Guo",
+          "level": 1
+        },
+        {
+          "hanzi": "国家",
+          "pinyin": "guó jiā",
+          "meaning": "country; nation; state",
+          "level": 1
+        },
+        {
+          "hanzi": "国外",
+          "pinyin": "guó wài",
+          "meaning": "abroad; external (affairs); overseas",
+          "level": 1
+        },
+        {
+          "hanzi": "过",
+          "pinyin": "Guō",
+          "meaning": "surname Guo",
+          "level": 1
+        },
+        {
+          "hanzi": "还",
+          "pinyin": "Huán",
+          "meaning": "surname Huan",
+          "level": 1
+        },
+        {
+          "hanzi": "还是",
+          "pinyin": "hái shi",
+          "meaning": "still (as before); had better; unexpectedly",
+          "level": 1
+        },
+        {
+          "hanzi": "还有",
+          "pinyin": "hái yǒu",
+          "meaning": "furthermore; in addition; still",
+          "level": 1
+        },
+        {
+          "hanzi": "孩子",
+          "pinyin": "hái zi",
+          "meaning": "child",
+          "level": 1
+        },
+        {
+          "hanzi": "汉语",
+          "pinyin": "Hàn yǔ",
+          "meaning": "Chinese language",
+          "level": 1
+        },
+        {
+          "hanzi": "汉字",
+          "pinyin": "hàn zì",
+          "meaning": "Chinese character; Japanese: kanji; Korean: hanja",
+          "level": 1
+        },
+        {
+          "hanzi": "好",
+          "pinyin": "hǎo",
+          "meaning": "good; appropriate; proper; all right!",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "lesson": 8,
+      "title": "Bài 8",
+      "words": [
+        {
+          "hanzi": "好吃",
+          "pinyin": "hǎo chī",
+          "meaning": "tasty; delicious",
+          "level": 1
+        },
+        {
+          "hanzi": "好看",
+          "pinyin": "hǎo kàn",
+          "meaning": "good-looking; nice-looking; good (of a movie, book, TV show etc)",
+          "level": 1
+        },
+        {
+          "hanzi": "好听",
+          "pinyin": "hǎo tīng",
+          "meaning": "pleasant to hear",
+          "level": 1
+        },
+        {
+          "hanzi": "好玩儿",
+          "pinyin": "hǎo wán r",
+          "meaning": "erhua variant of 好玩; amusing; fun",
+          "level": 1
+        },
+        {
+          "hanzi": "号",
+          "pinyin": "háo",
+          "meaning": "roar; cry",
+          "level": 1
+        },
+        {
+          "hanzi": "喝",
+          "pinyin": "hē",
+          "meaning": "to drink",
+          "level": 1
+        },
+        {
+          "hanzi": "和",
+          "pinyin": "hé",
+          "meaning": "old variant of 和",
+          "level": 1
+        },
+        {
+          "hanzi": "很",
+          "pinyin": "hěn",
+          "meaning": "(adverb of degree); quite; very",
+          "level": 1
+        },
+        {
+          "hanzi": "后",
+          "pinyin": "Hòu",
+          "meaning": "surname Hou",
+          "level": 1
+        },
+        {
+          "hanzi": "后边",
+          "pinyin": "hòu bian",
+          "meaning": "the back; the rear; the last bit; behind; near the end; at the back; later; afterwards",
+          "level": 1
+        },
+        {
+          "hanzi": "后天",
+          "pinyin": "hòu tiān",
+          "meaning": "the day after tomorrow; life after birth (the period in which one develops through experiences, contrasted with 天); acquired (not innate or congenital)",
+          "level": 1
+        },
+        {
+          "hanzi": "花",
+          "pinyin": "Huā",
+          "meaning": "surname Hua",
+          "level": 1
+        },
+        {
+          "hanzi": "话",
+          "pinyin": "huà",
+          "meaning": "dialect; language; spoken words",
+          "level": 1
+        },
+        {
+          "hanzi": "坏",
+          "pinyin": "huài",
+          "meaning": "bad; spoiled; broken",
+          "level": 1
+        },
+        {
+          "hanzi": "回",
+          "pinyin": "huí",
+          "meaning": "to circle; to go back; to turn around",
+          "level": 1
+        },
+        {
+          "hanzi": "回答",
+          "pinyin": "huí dá",
+          "meaning": "to reply; to answer; reply; answer",
+          "level": 1
+        },
+        {
+          "hanzi": "回到",
+          "pinyin": "huí dào",
+          "meaning": "to return to",
+          "level": 1
+        },
+        {
+          "hanzi": "回家",
+          "pinyin": "huí jiā",
+          "meaning": "to return home",
+          "level": 1
+        },
+        {
+          "hanzi": "回来",
+          "pinyin": "huí lai",
+          "meaning": "to return; to come back",
+          "level": 1
+        },
+        {
+          "hanzi": "回去",
+          "pinyin": "huí qu",
+          "meaning": "to return; to go back",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "lesson": 9,
+      "title": "Bài 9",
+      "words": [
+        {
+          "hanzi": "会",
+          "pinyin": "huì",
+          "meaning": "can; to have the skill; to know how to; to be likely to; to be sure to; to meet; to get together",
+          "level": 1
+        },
+        {
+          "hanzi": "火车",
+          "pinyin": "huǒ chē",
+          "meaning": "train",
+          "level": 1
+        },
+        {
+          "hanzi": "机场",
+          "pinyin": "jī chǎng",
+          "meaning": "airport; airfield; (slang) service provider for Shadowsocks or similar software for circumventing Internet censorship",
+          "level": 1
+        },
+        {
+          "hanzi": "机票",
+          "pinyin": "jī piào",
+          "meaning": "air ticket; passenger ticket",
+          "level": 1
+        },
+        {
+          "hanzi": "鸡蛋",
+          "pinyin": "jī dàn",
+          "meaning": "(chicken) egg; hen's egg",
+          "level": 1
+        },
+        {
+          "hanzi": "几",
+          "pinyin": "jī",
+          "meaning": "small table",
+          "level": 1
+        },
+        {
+          "hanzi": "记",
+          "pinyin": "jì",
+          "meaning": "to record; to note; to memorize",
+          "level": 1
+        },
+        {
+          "hanzi": "记得",
+          "pinyin": "jì de",
+          "meaning": "to remember",
+          "level": 1
+        },
+        {
+          "hanzi": "记住",
+          "pinyin": "jì zhu",
+          "meaning": "to remember; to bear in mind; to learn by heart",
+          "level": 1
+        },
+        {
+          "hanzi": "家",
+          "pinyin": "jiā",
+          "meaning": "used in 家伙 and 家俱",
+          "level": 1
+        },
+        {
+          "hanzi": "家里",
+          "pinyin": "jiā lǐ",
+          "meaning": "home",
+          "level": 1
+        },
+        {
+          "hanzi": "家人",
+          "pinyin": "jiā rén",
+          "meaning": "family member; (old) servant",
+          "level": 1
+        },
+        {
+          "hanzi": "间",
+          "pinyin": "jiān",
+          "meaning": "between; among; within a definite time or space",
+          "level": 1
+        },
+        {
+          "hanzi": "见",
+          "pinyin": "jiàn",
+          "meaning": "to see; to meet; to appear (to be sth)",
+          "level": 1
+        },
+        {
+          "hanzi": "见面",
+          "pinyin": "jiàn miàn",
+          "meaning": "to meet; to see each other",
+          "level": 1
+        },
+        {
+          "hanzi": "叫",
+          "pinyin": "jiào",
+          "meaning": "to shout; to call; to order",
+          "level": 1
+        },
+        {
+          "hanzi": "教",
+          "pinyin": "Jiào",
+          "meaning": "surname Jiao",
+          "level": 1
+        },
+        {
+          "hanzi": "教学楼",
+          "pinyin": "jiào xué lóu",
+          "meaning": "teaching block; school building",
+          "level": 1
+        },
+        {
+          "hanzi": "介绍",
+          "pinyin": "jiè shào",
+          "meaning": "to introduce (sb to sb); to give a presentation; to present (sb for a job etc)",
+          "level": 1
+        },
+        {
+          "hanzi": "姐",
+          "pinyin": "jiě",
+          "meaning": "older sister",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "lesson": 10,
+      "title": "Bài 10",
+      "words": [
+        {
+          "hanzi": "姐姐",
+          "pinyin": "jiě jie",
+          "meaning": "older sister",
+          "level": 1
+        },
+        {
+          "hanzi": "今年",
+          "pinyin": "jīn nián",
+          "meaning": "this year",
+          "level": 1
+        },
+        {
+          "hanzi": "今天",
+          "pinyin": "jīn tiān",
+          "meaning": "today; at the present; now",
+          "level": 1
+        },
+        {
+          "hanzi": "进",
+          "pinyin": "jìn",
+          "meaning": "to go forward; to advance; to go in",
+          "level": 1
+        },
+        {
+          "hanzi": "进来",
+          "pinyin": "jìn lái",
+          "meaning": "to come in",
+          "level": 1
+        },
+        {
+          "hanzi": "进去",
+          "pinyin": "jìn qù",
+          "meaning": "to go in",
+          "level": 1
+        },
+        {
+          "hanzi": "九",
+          "pinyin": "jiǔ",
+          "meaning": "nine; 9",
+          "level": 1
+        },
+        {
+          "hanzi": "就",
+          "pinyin": "jiù",
+          "meaning": "(after a suppositional clause) in that case; then; (after a clause of action) as soon as; immediately after; (same as 是) merely; nothing else but; simply; just; precisely; exactly",
+          "level": 1
+        },
+        {
+          "hanzi": "觉得",
+          "pinyin": "jué de",
+          "meaning": "to think that ...; to feel that ...; to feel (uncomfortable etc)",
+          "level": 1
+        },
+        {
+          "hanzi": "开",
+          "pinyin": "kāi",
+          "meaning": "to open (transitive or intransitive); (of ships, vehicles, troops etc) to start; to turn on; to put in operation; to operate; to run",
+          "level": 1
+        },
+        {
+          "hanzi": "开车",
+          "pinyin": "kāi chē",
+          "meaning": "to drive a car",
+          "level": 1
+        },
+        {
+          "hanzi": "开会",
+          "pinyin": "kāi huì",
+          "meaning": "to hold a meeting; to attend a meeting",
+          "level": 1
+        },
+        {
+          "hanzi": "开玩笑",
+          "pinyin": "kāi wán xiào",
+          "meaning": "to play a joke; to make fun of; to joke",
+          "level": 1
+        },
+        {
+          "hanzi": "看",
+          "pinyin": "kān",
+          "meaning": "to look after; to take care of; to watch",
+          "level": 1
+        },
+        {
+          "hanzi": "看病",
+          "pinyin": "kàn bìng",
+          "meaning": "to visit a doctor; to see a patient",
+          "level": 1
+        },
+        {
+          "hanzi": "看到",
+          "pinyin": "kàn dào",
+          "meaning": "to see",
+          "level": 1
+        },
+        {
+          "hanzi": "看见",
+          "pinyin": "kàn jiàn",
+          "meaning": "to see; to catch sight of",
+          "level": 1
+        },
+        {
+          "hanzi": "考",
+          "pinyin": "kǎo",
+          "meaning": "to beat; to hit; to inspect",
+          "level": 1
+        },
+        {
+          "hanzi": "考试",
+          "pinyin": "kǎo shì",
+          "meaning": "to take an exam; exam",
+          "level": 1
+        },
+        {
+          "hanzi": "渴",
+          "pinyin": "kě",
+          "meaning": "thirsty",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "lesson": 11,
+      "title": "Bài 11",
+      "words": [
+        {
+          "hanzi": "课",
+          "pinyin": "kè",
+          "meaning": "subject; course; class",
+          "level": 1
+        },
+        {
+          "hanzi": "课本",
+          "pinyin": "kè běn",
+          "meaning": "textbook",
+          "level": 1
+        },
+        {
+          "hanzi": "课文",
+          "pinyin": "kè wén",
+          "meaning": "text",
+          "level": 1
+        },
+        {
+          "hanzi": "口",
+          "pinyin": "kǒu",
+          "meaning": "mouth; classifier for things with mouths (people, domestic animals, cannons, wells etc); classifier for bites or mouthfuls",
+          "level": 1
+        },
+        {
+          "hanzi": "块",
+          "pinyin": "kuài",
+          "meaning": "lump; chunk; piece; classifier for pieces of cloth, cake, soap etc; (coll.) classifier for money and currency units",
+          "level": 1
+        },
+        {
+          "hanzi": "快",
+          "pinyin": "kuài",
+          "meaning": "rapid; quick; speed",
+          "level": 1
+        },
+        {
+          "hanzi": "来",
+          "pinyin": "lái",
+          "meaning": "to come; (used as a substitute for a more specific verb); hither (directional complement for motion toward the speaker, as in 回来)",
+          "level": 1
+        },
+        {
+          "hanzi": "来到",
+          "pinyin": "lái dào",
+          "meaning": "to arrive; to come",
+          "level": 1
+        },
+        {
+          "hanzi": "老",
+          "pinyin": "lǎo",
+          "meaning": "prefix used before the surname of a person or a numeral indicating the order of birth of the children in a family or to indicate affection or familiarity; old (of people); venerable (person)",
+          "level": 1
+        },
+        {
+          "hanzi": "老人",
+          "pinyin": "lǎo rén",
+          "meaning": "old man or woman; the elderly; one's aged parents or grandparents",
+          "level": 1
+        },
+        {
+          "hanzi": "老师",
+          "pinyin": "lǎo shī",
+          "meaning": "teacher",
+          "level": 1
+        },
+        {
+          "hanzi": "了",
+          "pinyin": "le",
+          "meaning": "(completed action marker); (modal particle indicating change of state, situation now); (modal particle intensifying preceding clause)",
+          "level": 1
+        },
+        {
+          "hanzi": "累",
+          "pinyin": "lěi",
+          "meaning": "to accumulate; to involve or implicate (Taiwan pr. [lèi]); continuous",
+          "level": 1
+        },
+        {
+          "hanzi": "冷",
+          "pinyin": "Lěng",
+          "meaning": "surname Leng",
+          "level": 1
+        },
+        {
+          "hanzi": "里",
+          "pinyin": "lǐ",
+          "meaning": "variant of 里",
+          "level": 1
+        },
+        {
+          "hanzi": "里边",
+          "pinyin": "lǐ bian",
+          "meaning": "inside",
+          "level": 1
+        },
+        {
+          "hanzi": "两",
+          "pinyin": "liǎng",
+          "meaning": "two; both; some",
+          "level": 1
+        },
+        {
+          "hanzi": "零",
+          "pinyin": "líng",
+          "meaning": "zero; nought; zero sign",
+          "level": 1
+        },
+        {
+          "hanzi": "六",
+          "pinyin": "liù",
+          "meaning": "six; 6",
+          "level": 1
+        },
+        {
+          "hanzi": "楼",
+          "pinyin": "Lóu",
+          "meaning": "surname Lou",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "lesson": 12,
+      "title": "Bài 12",
+      "words": [
+        {
+          "hanzi": "楼上",
+          "pinyin": "lóu shàng",
+          "meaning": "upstairs; (Internet slang) previous poster in a forum thread",
+          "level": 1
+        },
+        {
+          "hanzi": "楼下",
+          "pinyin": "lóu xià",
+          "meaning": "downstairs",
+          "level": 1
+        },
+        {
+          "hanzi": "路",
+          "pinyin": "Lù",
+          "meaning": "surname Lu",
+          "level": 1
+        },
+        {
+          "hanzi": "路口",
+          "pinyin": "lù kǒu",
+          "meaning": "crossing; intersection (of roads)",
+          "level": 1
+        },
+        {
+          "hanzi": "路上",
+          "pinyin": "lù shang",
+          "meaning": "on the road; on a journey; road surface",
+          "level": 1
+        },
+        {
+          "hanzi": "妈",
+          "pinyin": "mā",
+          "meaning": "ma; mom; mother",
+          "level": 1
+        },
+        {
+          "hanzi": "妈妈",
+          "pinyin": "mā ma",
+          "meaning": "mama; mommy; mother",
+          "level": 1
+        },
+        {
+          "hanzi": "马路",
+          "pinyin": "mǎ lù",
+          "meaning": "street; road",
+          "level": 1
+        },
+        {
+          "hanzi": "马上",
+          "pinyin": "mǎ shàng",
+          "meaning": "at once; right away; immediately",
+          "level": 1
+        },
+        {
+          "hanzi": "吗",
+          "pinyin": "má",
+          "meaning": "(coll.) what?",
+          "level": 1
+        },
+        {
+          "hanzi": "买",
+          "pinyin": "mǎi",
+          "meaning": "to buy; to purchase",
+          "level": 1
+        },
+        {
+          "hanzi": "慢",
+          "pinyin": "màn",
+          "meaning": "slow",
+          "level": 1
+        },
+        {
+          "hanzi": "忙",
+          "pinyin": "máng",
+          "meaning": "busy; hurriedly; to hurry",
+          "level": 1
+        },
+        {
+          "hanzi": "毛",
+          "pinyin": "Máo",
+          "meaning": "surname Mao",
+          "level": 1
+        },
+        {
+          "hanzi": "没",
+          "pinyin": "méi",
+          "meaning": "(negative prefix for verbs) have not; not",
+          "level": 1
+        },
+        {
+          "hanzi": "没关系",
+          "pinyin": "méi guān xi",
+          "meaning": "it doesn't matter",
+          "level": 1
+        },
+        {
+          "hanzi": "没什么",
+          "pinyin": "méi shén me",
+          "meaning": "nothing; it doesn't matter; it's nothing",
+          "level": 1
+        },
+        {
+          "hanzi": "没事儿",
+          "pinyin": "méi shì r",
+          "meaning": "to have spare time; free from work; it's not important",
+          "level": 1
+        },
+        {
+          "hanzi": "没有",
+          "pinyin": "méi yǒu",
+          "meaning": "haven't; hasn't; doesn't exist",
+          "level": 1
+        },
+        {
+          "hanzi": "妹",
+          "pinyin": "mèi",
+          "meaning": "younger sister",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "lesson": 13,
+      "title": "Bài 13",
+      "words": [
+        {
+          "hanzi": "妹妹",
+          "pinyin": "mèi mei",
+          "meaning": "younger sister; young woman",
+          "level": 1
+        },
+        {
+          "hanzi": "门",
+          "pinyin": "Mén",
+          "meaning": "surname Men",
+          "level": 1
+        },
+        {
+          "hanzi": "门口",
+          "pinyin": "mén kǒu",
+          "meaning": "doorway; gate",
+          "level": 1
+        },
+        {
+          "hanzi": "门票",
+          "pinyin": "mén piào",
+          "meaning": "ticket (for theater, cinema etc)",
+          "level": 1
+        },
+        {
+          "hanzi": "们",
+          "pinyin": "men",
+          "meaning": "plural marker for pronouns, and nouns referring to individuals",
+          "level": 1
+        },
+        {
+          "hanzi": "米饭",
+          "pinyin": "mǐ fàn",
+          "meaning": "(cooked) rice",
+          "level": 1
+        },
+        {
+          "hanzi": "面包",
+          "pinyin": "miàn bāo",
+          "meaning": "bread",
+          "level": 1
+        },
+        {
+          "hanzi": "面条儿",
+          "pinyin": "miàn tiáo r",
+          "meaning": "erhua variant of 面条; noodles",
+          "level": 1
+        },
+        {
+          "hanzi": "名字",
+          "pinyin": "míng zi",
+          "meaning": "name (of a person or thing)",
+          "level": 1
+        },
+        {
+          "hanzi": "明白",
+          "pinyin": "míng bai",
+          "meaning": "clear; obvious; unequivocal",
+          "level": 1
+        },
+        {
+          "hanzi": "明年",
+          "pinyin": "míng nián",
+          "meaning": "next year",
+          "level": 1
+        },
+        {
+          "hanzi": "明天",
+          "pinyin": "míng tiān",
+          "meaning": "tomorrow",
+          "level": 1
+        },
+        {
+          "hanzi": "拿",
+          "pinyin": "ná",
+          "meaning": "old variant of 拿",
+          "level": 1
+        },
+        {
+          "hanzi": "哪",
+          "pinyin": "nǎ",
+          "meaning": "how; which",
+          "level": 1
+        },
+        {
+          "hanzi": "哪儿",
+          "pinyin": "nǎ r",
+          "meaning": "where?; wherever; anywhere; somewhere; (used in rhetorical questions) how can ...?; how could ...?",
+          "level": 1
+        },
+        {
+          "hanzi": "哪里",
+          "pinyin": "nǎ lǐ",
+          "meaning": "where?; somewhere; anywhere",
+          "level": 1
+        },
+        {
+          "hanzi": "哪些",
+          "pinyin": "nǎ xiē",
+          "meaning": "which ones?; who?; what?",
+          "level": 1
+        },
+        {
+          "hanzi": "那",
+          "pinyin": "Nā",
+          "meaning": "surname Na",
+          "level": 1
+        },
+        {
+          "hanzi": "那边",
+          "pinyin": "nà bian",
+          "meaning": "over there; yonder",
+          "level": 1
+        },
+        {
+          "hanzi": "那儿",
+          "pinyin": "nà r",
+          "meaning": "there",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "lesson": 14,
+      "title": "Bài 14",
+      "words": [
+        {
+          "hanzi": "那里",
+          "pinyin": "nà li",
+          "meaning": "there; that place",
+          "level": 1
+        },
+        {
+          "hanzi": "那些",
+          "pinyin": "nà xiē",
+          "meaning": "those",
+          "level": 1
+        },
+        {
+          "hanzi": "奶",
+          "pinyin": "nǎi",
+          "meaning": "breast; milk; to breastfeed",
+          "level": 1
+        },
+        {
+          "hanzi": "奶奶",
+          "pinyin": "nǎi nai",
+          "meaning": "(informal) grandma (paternal grandmother); (respectful) mistress of the house; (coll.) boobies",
+          "level": 1
+        },
+        {
+          "hanzi": "男",
+          "pinyin": "nán",
+          "meaning": "male; Baron, lowest of five orders of nobility 位",
+          "level": 1
+        },
+        {
+          "hanzi": "男孩儿",
+          "pinyin": "nán hái r",
+          "meaning": "erhua variant of 男孩; boy",
+          "level": 1
+        },
+        {
+          "hanzi": "男朋友",
+          "pinyin": "nán péng you",
+          "meaning": "boyfriend",
+          "level": 1
+        },
+        {
+          "hanzi": "男人",
+          "pinyin": "nán rén",
+          "meaning": "a man; a male; men",
+          "level": 1
+        },
+        {
+          "hanzi": "男生",
+          "pinyin": "nán shēng",
+          "meaning": "schoolboy; male student; boy",
+          "level": 1
+        },
+        {
+          "hanzi": "南",
+          "pinyin": "Nán",
+          "meaning": "surname Nan",
+          "level": 1
+        },
+        {
+          "hanzi": "南边",
+          "pinyin": "nán bian",
+          "meaning": "south; south side; southern part",
+          "level": 1
+        },
+        {
+          "hanzi": "难",
+          "pinyin": "nán",
+          "meaning": "difficult (to...); problem; difficulty",
+          "level": 1
+        },
+        {
+          "hanzi": "呢",
+          "pinyin": "ne",
+          "meaning": "particle indicating that a previously asked question is to be applied to the preceding word (\"What about ...?\", \"And ...?\"); particle for inquiring about location (\"Where is ...?\"); particle signaling a pause, to emphasize the preceding words and allow the listener time to take them on board (\"ok?\", \"are you with me?\")",
+          "level": 1
+        },
+        {
+          "hanzi": "能",
+          "pinyin": "Néng",
+          "meaning": "surname Neng",
+          "level": 1
+        },
+        {
+          "hanzi": "你",
+          "pinyin": "nǐ",
+          "meaning": "you (informal, as opposed to courteous 您)",
+          "level": 1
+        },
+        {
+          "hanzi": "你们",
+          "pinyin": "nǐ men",
+          "meaning": "you (plural)",
+          "level": 1
+        },
+        {
+          "hanzi": "年",
+          "pinyin": "Nián",
+          "meaning": "surname Nian",
+          "level": 1
+        },
+        {
+          "hanzi": "您",
+          "pinyin": "nín",
+          "meaning": "you (courteous, as opposed to informal 你)",
+          "level": 1
+        },
+        {
+          "hanzi": "牛奶",
+          "pinyin": "niú nǎi",
+          "meaning": "cow's milk",
+          "level": 1
+        },
+        {
+          "hanzi": "女",
+          "pinyin": "nǚ",
+          "meaning": "female; woman; daughter",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "lesson": 15,
+      "title": "Bài 15",
+      "words": [
+        {
+          "hanzi": "女儿",
+          "pinyin": "nǚ ér",
+          "meaning": "daughter",
+          "level": 1
+        },
+        {
+          "hanzi": "女孩儿",
+          "pinyin": "nǚ hái r",
+          "meaning": "erhua variant of 女孩; girl",
+          "level": 1
+        },
+        {
+          "hanzi": "女朋友",
+          "pinyin": "nǚ péng you",
+          "meaning": "girlfriend",
+          "level": 1
+        },
+        {
+          "hanzi": "女人",
+          "pinyin": "nǚ rén",
+          "meaning": "woman",
+          "level": 1
+        },
+        {
+          "hanzi": "女生",
+          "pinyin": "nǚ shēng",
+          "meaning": "schoolgirl; female student; girl",
+          "level": 1
+        },
+        {
+          "hanzi": "旁边",
+          "pinyin": "páng biān",
+          "meaning": "side; adjacent place",
+          "level": 1
+        },
+        {
+          "hanzi": "跑",
+          "pinyin": "páo",
+          "meaning": "(of an animal) to paw (the ground)",
+          "level": 1
+        },
+        {
+          "hanzi": "朋友",
+          "pinyin": "péng you",
+          "meaning": "friend",
+          "level": 1
+        },
+        {
+          "hanzi": "票",
+          "pinyin": "piào",
+          "meaning": "ticket; ballot; banknote",
+          "level": 1
+        },
+        {
+          "hanzi": "七",
+          "pinyin": "qī",
+          "meaning": "seven; 7",
+          "level": 1
+        },
+        {
+          "hanzi": "起",
+          "pinyin": "qǐ",
+          "meaning": "to rise; to raise; to get up",
+          "level": 1
+        },
+        {
+          "hanzi": "起床",
+          "pinyin": "qǐ chuáng",
+          "meaning": "to get out of bed; to get up",
+          "level": 1
+        },
+        {
+          "hanzi": "起来",
+          "pinyin": "qǐ lai",
+          "meaning": "to stand up; to get up; also pr. [qǐ lái]",
+          "level": 1
+        },
+        {
+          "hanzi": "汽车",
+          "pinyin": "qì chē",
+          "meaning": "car; automobile; bus",
+          "level": 1
+        },
+        {
+          "hanzi": "前",
+          "pinyin": "qián",
+          "meaning": "front; forward; ahead",
+          "level": 1
+        },
+        {
+          "hanzi": "前边",
+          "pinyin": "qián bian",
+          "meaning": "front; the front side; in front of",
+          "level": 1
+        },
+        {
+          "hanzi": "前天",
+          "pinyin": "qián tiān",
+          "meaning": "the day before yesterday",
+          "level": 1
+        },
+        {
+          "hanzi": "钱",
+          "pinyin": "Qián",
+          "meaning": "surname Qian",
+          "level": 1
+        },
+        {
+          "hanzi": "钱包",
+          "pinyin": "qián bāo",
+          "meaning": "purse; wallet",
+          "level": 1
+        },
+        {
+          "hanzi": "请",
+          "pinyin": "qǐng",
+          "meaning": "to ask; to invite; please (do sth)",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "lesson": 16,
+      "title": "Bài 16",
+      "words": [
+        {
+          "hanzi": "请假",
+          "pinyin": "qǐng jià",
+          "meaning": "to request leave of absence",
+          "level": 1
+        },
+        {
+          "hanzi": "请进",
+          "pinyin": "qǐng jìn",
+          "meaning": "\"please come in\"",
+          "level": 1
+        },
+        {
+          "hanzi": "请问",
+          "pinyin": "qǐng wèn",
+          "meaning": "Excuse me, may I ask...?",
+          "level": 1
+        },
+        {
+          "hanzi": "请坐",
+          "pinyin": "qǐng zuò",
+          "meaning": "please, have a seat",
+          "level": 1
+        },
+        {
+          "hanzi": "球",
+          "pinyin": "qiú",
+          "meaning": "ball; sphere; globe",
+          "level": 1
+        },
+        {
+          "hanzi": "去",
+          "pinyin": "qù",
+          "meaning": "to go; to go to (a place); (of a time etc) last",
+          "level": 1
+        },
+        {
+          "hanzi": "去年",
+          "pinyin": "qù nián",
+          "meaning": "last year",
+          "level": 1
+        },
+        {
+          "hanzi": "热",
+          "pinyin": "rè",
+          "meaning": "to warm up; to heat up; hot (of weather)",
+          "level": 1
+        },
+        {
+          "hanzi": "人",
+          "pinyin": "rén",
+          "meaning": "person; people",
+          "level": 1
+        },
+        {
+          "hanzi": "认识",
+          "pinyin": "rèn shi",
+          "meaning": "to know; to recognize; to be familiar with",
+          "level": 1
+        },
+        {
+          "hanzi": "认真",
+          "pinyin": "rèn zhēn",
+          "meaning": "conscientious; earnest; serious",
+          "level": 1
+        },
+        {
+          "hanzi": "日",
+          "pinyin": "Rì",
+          "meaning": "abbr. for 本, Japan",
+          "level": 1
+        },
+        {
+          "hanzi": "日期",
+          "pinyin": "rì qī",
+          "meaning": "date",
+          "level": 1
+        },
+        {
+          "hanzi": "肉",
+          "pinyin": "ròu",
+          "meaning": "meat; flesh; pulp (of a fruit)",
+          "level": 1
+        },
+        {
+          "hanzi": "三",
+          "pinyin": "Sān",
+          "meaning": "surname San",
+          "level": 1
+        },
+        {
+          "hanzi": "山",
+          "pinyin": "Shān",
+          "meaning": "surname Shan",
+          "level": 1
+        },
+        {
+          "hanzi": "商场",
+          "pinyin": "shāng chǎng",
+          "meaning": "shopping mall; shopping center; department store",
+          "level": 1
+        },
+        {
+          "hanzi": "商店",
+          "pinyin": "shāng diàn",
+          "meaning": "store; shop",
+          "level": 1
+        },
+        {
+          "hanzi": "上",
+          "pinyin": "shǎng",
+          "meaning": "used in 上声",
+          "level": 1
+        },
+        {
+          "hanzi": "上班",
+          "pinyin": "shàng bān",
+          "meaning": "to go to work; to be on duty; to start work",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "lesson": 17,
+      "title": "Bài 17",
+      "words": [
+        {
+          "hanzi": "上边",
+          "pinyin": "shàng bian",
+          "meaning": "the top; above; overhead",
+          "level": 1
+        },
+        {
+          "hanzi": "上车",
+          "pinyin": "shàng chē",
+          "meaning": "to get on or into (a bus, train, car etc)",
+          "level": 1
+        },
+        {
+          "hanzi": "上次",
+          "pinyin": "shàng cì",
+          "meaning": "last time",
+          "level": 1
+        },
+        {
+          "hanzi": "上课",
+          "pinyin": "shàng kè",
+          "meaning": "to go to class; to attend class; to go to teach a class",
+          "level": 1
+        },
+        {
+          "hanzi": "上网",
+          "pinyin": "shàng wǎng",
+          "meaning": "to go online; to connect to the Internet; (of a document etc) to be uploaded to the Internet",
+          "level": 1
+        },
+        {
+          "hanzi": "上午",
+          "pinyin": "shàng wǔ",
+          "meaning": "morning",
+          "level": 1
+        },
+        {
+          "hanzi": "上学",
+          "pinyin": "shàng xué",
+          "meaning": "to go to school; to attend school",
+          "level": 1
+        },
+        {
+          "hanzi": "少",
+          "pinyin": "shǎo",
+          "meaning": "few; less; to lack",
+          "level": 1
+        },
+        {
+          "hanzi": "身上",
+          "pinyin": "shēn shang",
+          "meaning": "on the body; at hand; among",
+          "level": 1
+        },
+        {
+          "hanzi": "身体",
+          "pinyin": "shēn tǐ",
+          "meaning": "the body; one's health; in person",
+          "level": 1
+        },
+        {
+          "hanzi": "什么",
+          "pinyin": "shén me",
+          "meaning": "what?; something; anything",
+          "level": 1
+        },
+        {
+          "hanzi": "生病",
+          "pinyin": "shēng bìng",
+          "meaning": "to fall ill",
+          "level": 1
+        },
+        {
+          "hanzi": "生气",
+          "pinyin": "shēng qì",
+          "meaning": "to get angry; to take offense; angry",
+          "level": 1
+        },
+        {
+          "hanzi": "生日",
+          "pinyin": "shēng rì",
+          "meaning": "birthday",
+          "level": 1
+        },
+        {
+          "hanzi": "十",
+          "pinyin": "shí",
+          "meaning": "ten; 10",
+          "level": 1
+        },
+        {
+          "hanzi": "时候",
+          "pinyin": "shí hou",
+          "meaning": "time; length of time; moment",
+          "level": 1
+        },
+        {
+          "hanzi": "时间",
+          "pinyin": "shí jiān",
+          "meaning": "time; period",
+          "level": 1
+        },
+        {
+          "hanzi": "事",
+          "pinyin": "shì",
+          "meaning": "matter; thing; item",
+          "level": 1
+        },
+        {
+          "hanzi": "试",
+          "pinyin": "shì",
+          "meaning": "to test; to try; experiment",
+          "level": 1
+        },
+        {
+          "hanzi": "是",
+          "pinyin": "shì",
+          "meaning": "to be (followed by substantives only); correct; right; true; (respectful acknowledgement of a command) very well",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "lesson": 18,
+      "title": "Bài 18",
+      "words": [
+        {
+          "hanzi": "是不是",
+          "pinyin": "shì bù shì",
+          "meaning": "is or isn't; yes or no; whether or not",
+          "level": 1
+        },
+        {
+          "hanzi": "手",
+          "pinyin": "shǒu",
+          "meaning": "hand; (formal) to hold; person engaged in certain types of work",
+          "level": 1
+        },
+        {
+          "hanzi": "手机",
+          "pinyin": "shǒu jī",
+          "meaning": "cell phone; mobile phone",
+          "level": 1
+        },
+        {
+          "hanzi": "书",
+          "pinyin": "Shū",
+          "meaning": "abbr. for 书经",
+          "level": 1
+        },
+        {
+          "hanzi": "书包",
+          "pinyin": "shū bāo",
+          "meaning": "schoolbag; satchel; bookbag",
+          "level": 1
+        },
+        {
+          "hanzi": "书店",
+          "pinyin": "shū diàn",
+          "meaning": "bookstore",
+          "level": 1
+        },
+        {
+          "hanzi": "树",
+          "pinyin": "shù",
+          "meaning": "tree; to cultivate; to set up",
+          "level": 1
+        },
+        {
+          "hanzi": "谁",
+          "pinyin": "shéi",
+          "meaning": "who; also pr. [shuí]",
+          "level": 1
+        },
+        {
+          "hanzi": "水",
+          "pinyin": "Shuǐ",
+          "meaning": "surname Shui",
+          "level": 1
+        },
+        {
+          "hanzi": "水果",
+          "pinyin": "shuǐ guǒ",
+          "meaning": "fruit",
+          "level": 1
+        },
+        {
+          "hanzi": "睡",
+          "pinyin": "shuì",
+          "meaning": "to sleep; to lie down",
+          "level": 1
+        },
+        {
+          "hanzi": "睡觉",
+          "pinyin": "shuì jiào",
+          "meaning": "to go to bed; to sleep",
+          "level": 1
+        },
+        {
+          "hanzi": "说",
+          "pinyin": "shuì",
+          "meaning": "to persuade",
+          "level": 1
+        },
+        {
+          "hanzi": "说话",
+          "pinyin": "shuō huà",
+          "meaning": "to speak; to say; to talk",
+          "level": 1
+        },
+        {
+          "hanzi": "四",
+          "pinyin": "sì",
+          "meaning": "four; 4",
+          "level": 1
+        },
+        {
+          "hanzi": "送",
+          "pinyin": "sòng",
+          "meaning": "to send; to deliver; to transmit; to give (as a present); to see (sb) off",
+          "level": 1
+        },
+        {
+          "hanzi": "岁",
+          "pinyin": "suì",
+          "meaning": "years old",
+          "level": 1
+        },
+        {
+          "hanzi": "他",
+          "pinyin": "tā",
+          "meaning": "he; him (used for either sex when the sex is unknown or unimportant); (used before sb's name for emphasis); (used as a meaningless mock object)",
+          "level": 1
+        },
+        {
+          "hanzi": "他们",
+          "pinyin": "tā men",
+          "meaning": "they",
+          "level": 1
+        },
+        {
+          "hanzi": "她",
+          "pinyin": "tā",
+          "meaning": "she",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "lesson": 19,
+      "title": "Bài 19",
+      "words": [
+        {
+          "hanzi": "她们",
+          "pinyin": "tā men",
+          "meaning": "they; them (for females)",
+          "level": 1
+        },
+        {
+          "hanzi": "太",
+          "pinyin": "tài",
+          "meaning": "highest; greatest; too (much)",
+          "level": 1
+        },
+        {
+          "hanzi": "天",
+          "pinyin": "tiān",
+          "meaning": "day; sky; heaven",
+          "level": 1
+        },
+        {
+          "hanzi": "天气",
+          "pinyin": "tiān qì",
+          "meaning": "weather",
+          "level": 1
+        },
+        {
+          "hanzi": "听",
+          "pinyin": "yǐn",
+          "meaning": "smile (archaic)",
+          "level": 1
+        },
+        {
+          "hanzi": "听到",
+          "pinyin": "tīng dào",
+          "meaning": "to hear",
+          "level": 1
+        },
+        {
+          "hanzi": "听见",
+          "pinyin": "tīng jiàn",
+          "meaning": "to hear",
+          "level": 1
+        },
+        {
+          "hanzi": "听写",
+          "pinyin": "tīng xiě",
+          "meaning": "(of a pupil) to write down (in a dictation exercise); dictation; (music) to transcribe by ear",
+          "level": 1
+        },
+        {
+          "hanzi": "同学",
+          "pinyin": "tóng xué",
+          "meaning": "to study at the same school; fellow student; classmate",
+          "level": 1
+        },
+        {
+          "hanzi": "图书馆",
+          "pinyin": "tú shū guǎn",
+          "meaning": "library",
+          "level": 1
+        },
+        {
+          "hanzi": "外",
+          "pinyin": "wài",
+          "meaning": "outside; in addition; foreign",
+          "level": 1
+        },
+        {
+          "hanzi": "外边",
+          "pinyin": "wài bian",
+          "meaning": "outside; outer surface; abroad",
+          "level": 1
+        },
+        {
+          "hanzi": "外国",
+          "pinyin": "wài guó",
+          "meaning": "foreign (country)",
+          "level": 1
+        },
+        {
+          "hanzi": "外语",
+          "pinyin": "wài yǔ",
+          "meaning": "foreign language",
+          "level": 1
+        },
+        {
+          "hanzi": "玩儿",
+          "pinyin": "wán r",
+          "meaning": "to play; to have fun; to hang out",
+          "level": 1
+        },
+        {
+          "hanzi": "晚",
+          "pinyin": "wǎn",
+          "meaning": "evening; night; late",
+          "level": 1
+        },
+        {
+          "hanzi": "晚饭",
+          "pinyin": "wǎn fàn",
+          "meaning": "evening meal; dinner; supper",
+          "level": 1
+        },
+        {
+          "hanzi": "晚上",
+          "pinyin": "wǎn shang",
+          "meaning": "evening; night; in the evening",
+          "level": 1
+        },
+        {
+          "hanzi": "网上",
+          "pinyin": "wǎng shàng",
+          "meaning": "online",
+          "level": 1
+        },
+        {
+          "hanzi": "网友",
+          "pinyin": "wǎng yǒu",
+          "meaning": "online friend; Internet user",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "lesson": 20,
+      "title": "Bài 20",
+      "words": [
+        {
+          "hanzi": "忘",
+          "pinyin": "wàng",
+          "meaning": "to forget; to overlook; to neglect",
+          "level": 1
+        },
+        {
+          "hanzi": "忘记",
+          "pinyin": "wàng jì",
+          "meaning": "to forget",
+          "level": 1
+        },
+        {
+          "hanzi": "问",
+          "pinyin": "wèn",
+          "meaning": "to ask; to inquire",
+          "level": 1
+        },
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ",
+          "meaning": "I; me; my",
+          "level": 1
+        },
+        {
+          "hanzi": "我们",
+          "pinyin": "wǒ men",
+          "meaning": "we; us; ourselves",
+          "level": 1
+        },
+        {
+          "hanzi": "五",
+          "pinyin": "wǔ",
+          "meaning": "five; 5",
+          "level": 1
+        },
+        {
+          "hanzi": "午饭",
+          "pinyin": "wǔ fàn",
+          "meaning": "lunch",
+          "level": 1
+        },
+        {
+          "hanzi": "洗",
+          "pinyin": "xǐ",
+          "meaning": "to wash; to bathe; to develop (photographs); to shuffle (cards etc)",
+          "level": 1
+        },
+        {
+          "hanzi": "洗手间",
+          "pinyin": "xǐ shǒu jiān",
+          "meaning": "toilet; lavatory; washroom",
+          "level": 1
+        },
+        {
+          "hanzi": "喜欢",
+          "pinyin": "xǐ huan",
+          "meaning": "to like; to be fond of",
+          "level": 1
+        },
+        {
+          "hanzi": "西",
+          "pinyin": "Xī",
+          "meaning": "the West; abbr. for Spain 牙; Spanish",
+          "level": 1
+        },
+        {
+          "hanzi": "西边",
+          "pinyin": "xī biān",
+          "meaning": "west; west side; western part",
+          "level": 1
+        },
+        {
+          "hanzi": "下",
+          "pinyin": "xià",
+          "meaning": "down; downwards; below",
+          "level": 1
+        },
+        {
+          "hanzi": "下班",
+          "pinyin": "xià bān",
+          "meaning": "to finish work; to get off work",
+          "level": 1
+        },
+        {
+          "hanzi": "下边",
+          "pinyin": "xià bian",
+          "meaning": "under; the underside; below",
+          "level": 1
+        },
+        {
+          "hanzi": "下车",
+          "pinyin": "xià chē",
+          "meaning": "to get off or out of (a bus, train, car etc)",
+          "level": 1
+        },
+        {
+          "hanzi": "下次",
+          "pinyin": "xià cì",
+          "meaning": "next time",
+          "level": 1
+        },
+        {
+          "hanzi": "下课",
+          "pinyin": "xià kè",
+          "meaning": "to finish class; to get out of class; (fig.) (esp. of a sports coach) to be dismissed",
+          "level": 1
+        },
+        {
+          "hanzi": "下午",
+          "pinyin": "xià wǔ",
+          "meaning": "afternoon; p.m.",
+          "level": 1
+        },
+        {
+          "hanzi": "下雨",
+          "pinyin": "xià yǔ",
+          "meaning": "to rain",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "lesson": 21,
+      "title": "Bài 21",
+      "words": [
+        {
+          "hanzi": "先",
+          "pinyin": "xiān",
+          "meaning": "early; prior; former",
+          "level": 1
+        },
+        {
+          "hanzi": "先生",
+          "pinyin": "xiān sheng",
+          "meaning": "teacher; gentleman; sir; mister (Mr.); husband",
+          "level": 1
+        },
+        {
+          "hanzi": "现在",
+          "pinyin": "xiàn zài",
+          "meaning": "now; at present; at the moment",
+          "level": 1
+        },
+        {
+          "hanzi": "想",
+          "pinyin": "xiǎng",
+          "meaning": "to think (about); to think of; to devise; to think (that); to believe (that)",
+          "level": 1
+        },
+        {
+          "hanzi": "小",
+          "pinyin": "xiǎo",
+          "meaning": "small; tiny; few",
+          "level": 1
+        },
+        {
+          "hanzi": "小孩儿",
+          "pinyin": "xiǎo hái r",
+          "meaning": "erhua variant of 小孩; child",
+          "level": 1
+        },
+        {
+          "hanzi": "小姐",
+          "pinyin": "xiǎo jie",
+          "meaning": "young lady; miss; (slang) prostitute",
+          "level": 1
+        },
+        {
+          "hanzi": "小朋友",
+          "pinyin": "xiǎo péng yǒu",
+          "meaning": "child",
+          "level": 1
+        },
+        {
+          "hanzi": "小时",
+          "pinyin": "xiǎo shí",
+          "meaning": "hour",
+          "level": 1
+        },
+        {
+          "hanzi": "小学",
+          "pinyin": "xiǎo xué",
+          "meaning": "elementary school; primary school",
+          "level": 1
+        },
+        {
+          "hanzi": "小学生",
+          "pinyin": "xiǎo xué shēng",
+          "meaning": "primary school student; schoolchild; (fig.) beginner",
+          "level": 1
+        },
+        {
+          "hanzi": "笑",
+          "pinyin": "xiào",
+          "meaning": "old variant of 笑",
+          "level": 1
+        },
+        {
+          "hanzi": "写",
+          "pinyin": "xiě",
+          "meaning": "to write",
+          "level": 1
+        },
+        {
+          "hanzi": "谢谢",
+          "pinyin": "xiè xie",
+          "meaning": "to thank; thanks; thank you",
+          "level": 1
+        },
+        {
+          "hanzi": "新",
+          "pinyin": "Xīn",
+          "meaning": "abbr. for Xinjiang 疆 or Singapore 坡; surname Xin",
+          "level": 1
+        },
+        {
+          "hanzi": "新年",
+          "pinyin": "xīn nián",
+          "meaning": "New Year",
+          "level": 1
+        },
+        {
+          "hanzi": "星期",
+          "pinyin": "xīng qī",
+          "meaning": "week; day of the week; Sunday",
+          "level": 1
+        },
+        {
+          "hanzi": "星期日",
+          "pinyin": "Xīng qī rì",
+          "meaning": "Sunday",
+          "level": 1
+        },
+        {
+          "hanzi": "星期天",
+          "pinyin": "Xīng qī tiān",
+          "meaning": "Sunday",
+          "level": 1
+        },
+        {
+          "hanzi": "行",
+          "pinyin": "háng",
+          "meaning": "row; line; commercial firm",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "lesson": 22,
+      "title": "Bài 22",
+      "words": [
+        {
+          "hanzi": "休息",
+          "pinyin": "xiū xi",
+          "meaning": "rest; to rest",
+          "level": 1
+        },
+        {
+          "hanzi": "学",
+          "pinyin": "xué",
+          "meaning": "to learn; to study; to imitate",
+          "level": 1
+        },
+        {
+          "hanzi": "学生",
+          "pinyin": "xué sheng",
+          "meaning": "student; schoolchild",
+          "level": 1
+        },
+        {
+          "hanzi": "学习",
+          "pinyin": "xué xí",
+          "meaning": "to learn; to study",
+          "level": 1
+        },
+        {
+          "hanzi": "学校",
+          "pinyin": "xué xiào",
+          "meaning": "school",
+          "level": 1
+        },
+        {
+          "hanzi": "学院",
+          "pinyin": "xué yuàn",
+          "meaning": "college; educational institute; school",
+          "level": 1
+        },
+        {
+          "hanzi": "要",
+          "pinyin": "yāo",
+          "meaning": "(bound form) to demand; to coerce",
+          "level": 1
+        },
+        {
+          "hanzi": "也",
+          "pinyin": "Yě",
+          "meaning": "surname Ye",
+          "level": 1
+        },
+        {
+          "hanzi": "页",
+          "pinyin": "xié",
+          "meaning": "head",
+          "level": 1
+        },
+        {
+          "hanzi": "爷爷",
+          "pinyin": "yé ye",
+          "meaning": "(coll.) father's father; paternal grandfather",
+          "level": 1
+        },
+        {
+          "hanzi": "一",
+          "pinyin": "yī",
+          "meaning": "one; single; a (article)",
+          "level": 1
+        },
+        {
+          "hanzi": "一半",
+          "pinyin": "yī bàn",
+          "meaning": "half",
+          "level": 1
+        },
+        {
+          "hanzi": "一边",
+          "pinyin": "yī biān",
+          "meaning": "one side; either side; on the one hand",
+          "level": 1
+        },
+        {
+          "hanzi": "一点儿",
+          "pinyin": "yī diǎn r",
+          "meaning": "erhua variant of 一点; a bit; a little bit; (used in negative expressions) (not) the least bit",
+          "level": 1
+        },
+        {
+          "hanzi": "一会儿",
+          "pinyin": "yī huì r",
+          "meaning": "a moment; a while; in a moment",
+          "level": 1
+        },
+        {
+          "hanzi": "一块儿",
+          "pinyin": "yī kuài r",
+          "meaning": "erhua variant of 一块; a piece; a chunk; (coll.) one yuan; one dollar",
+          "level": 1
+        },
+        {
+          "hanzi": "一起",
+          "pinyin": "yī qǐ",
+          "meaning": "in the same place; together; with",
+          "level": 1
+        },
+        {
+          "hanzi": "一下儿",
+          "pinyin": "yī xià r",
+          "meaning": "erhua variant of 一下; one time; once; all of sudden",
+          "level": 1
+        },
+        {
+          "hanzi": "一些",
+          "pinyin": "yī xiē",
+          "meaning": "some; a few; a little",
+          "level": 1
+        },
+        {
+          "hanzi": "一样",
+          "pinyin": "yī yàng",
+          "meaning": "same; like; equal to",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "lesson": 23,
+      "title": "Bài 23",
+      "words": [
+        {
+          "hanzi": "衣服",
+          "pinyin": "yī fu",
+          "meaning": "clothes",
+          "level": 1
+        },
+        {
+          "hanzi": "医生",
+          "pinyin": "yī shēng",
+          "meaning": "doctor",
+          "level": 1
+        },
+        {
+          "hanzi": "医院",
+          "pinyin": "yī yuàn",
+          "meaning": "hospital",
+          "level": 1
+        },
+        {
+          "hanzi": "用",
+          "pinyin": "yòng",
+          "meaning": "to use; to employ; to have to",
+          "level": 1
+        },
+        {
+          "hanzi": "有",
+          "pinyin": "yǒu",
+          "meaning": "to have; there is; (bound form) having; with; -ful; -ed; -al (as in 意 intentional)",
+          "level": 1
+        },
+        {
+          "hanzi": "有的",
+          "pinyin": "yǒu de",
+          "meaning": "(there are) some (who are...); some (exist)",
+          "level": 1
+        },
+        {
+          "hanzi": "有名",
+          "pinyin": "yǒu míng",
+          "meaning": "famous; well-known",
+          "level": 1
+        },
+        {
+          "hanzi": "有时",
+          "pinyin": "yǒu shí",
+          "meaning": "sometimes; now and then",
+          "level": 1
+        },
+        {
+          "hanzi": "有时候",
+          "pinyin": "yǒu shí hou",
+          "meaning": "sometimes",
+          "level": 1
+        },
+        {
+          "hanzi": "有些",
+          "pinyin": "yǒu xiē",
+          "meaning": "some; somewhat",
+          "level": 1
+        },
+        {
+          "hanzi": "有一些",
+          "pinyin": "yǒu yī xiē",
+          "meaning": "somewhat; rather; some",
+          "level": 1
+        },
+        {
+          "hanzi": "有用",
+          "pinyin": "yǒu yòng",
+          "meaning": "useful",
+          "level": 1
+        },
+        {
+          "hanzi": "右",
+          "pinyin": "yòu",
+          "meaning": "(bound form) right; right-hand side; (bound form) (politics) right of center; (bound form) (old) west",
+          "level": 1
+        },
+        {
+          "hanzi": "右边",
+          "pinyin": "yòu bian",
+          "meaning": "right side; right, to the right",
+          "level": 1
+        },
+        {
+          "hanzi": "雨",
+          "pinyin": "yǔ",
+          "meaning": "rain",
+          "level": 1
+        },
+        {
+          "hanzi": "元",
+          "pinyin": "Yuán",
+          "meaning": "surname Yuan; the Yuan or Mongol dynasty (1279-1368)",
+          "level": 1
+        },
+        {
+          "hanzi": "远",
+          "pinyin": "yuǎn",
+          "meaning": "far; distant; remote",
+          "level": 1
+        },
+        {
+          "hanzi": "月",
+          "pinyin": "yuè",
+          "meaning": "moon; month; monthly",
+          "level": 1
+        },
+        {
+          "hanzi": "再",
+          "pinyin": "zài",
+          "meaning": "again; once more; re-; second; another; then (after sth, and not until then)",
+          "level": 1
+        },
+        {
+          "hanzi": "再见",
+          "pinyin": "zài jiàn",
+          "meaning": "goodbye; see you again later",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "lesson": 24,
+      "title": "Bài 24",
+      "words": [
+        {
+          "hanzi": "在",
+          "pinyin": "zài",
+          "meaning": "to exist; to be alive; (of sb or sth) to be (located) at; (used before a verb to indicate an action in progress)",
+          "level": 1
+        },
+        {
+          "hanzi": "在家",
+          "pinyin": "zài jiā",
+          "meaning": "to be at home; (at a workplace) to be in (as opposed to being away on official business 差); (Buddhism etc) to remain a layman (as opposed to becoming a monk or a nun 家)",
+          "level": 1
+        },
+        {
+          "hanzi": "早",
+          "pinyin": "zǎo",
+          "meaning": "early; morning; Good morning!",
+          "level": 1
+        },
+        {
+          "hanzi": "早饭",
+          "pinyin": "zǎo fàn",
+          "meaning": "breakfast",
+          "level": 1
+        },
+        {
+          "hanzi": "早上",
+          "pinyin": "zǎo shang",
+          "meaning": "early morning",
+          "level": 1
+        },
+        {
+          "hanzi": "怎么",
+          "pinyin": "zěn me",
+          "meaning": "how?; what?; why?",
+          "level": 1
+        },
+        {
+          "hanzi": "站",
+          "pinyin": "zhàn",
+          "meaning": "station; to stand; to halt",
+          "level": 1
+        },
+        {
+          "hanzi": "找",
+          "pinyin": "zhǎo",
+          "meaning": "to try to find; to look for; to call on sb",
+          "level": 1
+        },
+        {
+          "hanzi": "找到",
+          "pinyin": "zhǎo dào",
+          "meaning": "to find",
+          "level": 1
+        },
+        {
+          "hanzi": "这",
+          "pinyin": "zhè",
+          "meaning": "(pronoun) this; these; (bound form) this; the (followed by a noun); (bound form) this; these (followed by a classifier) (in this sense, commonly pr. [zhèi], esp. in Beijing)",
+          "level": 1
+        },
+        {
+          "hanzi": "这边",
+          "pinyin": "zhè biān",
+          "meaning": "this side; here",
+          "level": 1
+        },
+        {
+          "hanzi": "这儿",
+          "pinyin": "zhè r",
+          "meaning": "here",
+          "level": 1
+        },
+        {
+          "hanzi": "这里",
+          "pinyin": "zhè lǐ",
+          "meaning": "variant of 这里",
+          "level": 1
+        },
+        {
+          "hanzi": "这些",
+          "pinyin": "zhè xiē",
+          "meaning": "these",
+          "level": 1
+        },
+        {
+          "hanzi": "着",
+          "pinyin": "zhāo",
+          "meaning": "(chess) move; trick; all right!",
+          "level": 1
+        },
+        {
+          "hanzi": "真",
+          "pinyin": "zhēn",
+          "meaning": "really; truly; indeed",
+          "level": 1
+        },
+        {
+          "hanzi": "真的",
+          "pinyin": "zhēn de",
+          "meaning": "really, truly, indeed",
+          "level": 1
+        },
+        {
+          "hanzi": "正",
+          "pinyin": "zhēng",
+          "meaning": "first month of the lunar year",
+          "level": 1
+        },
+        {
+          "hanzi": "正在",
+          "pinyin": "zhèng zài",
+          "meaning": "just at (that time); right in (that place); right in the middle of (doing sth)",
+          "level": 1
+        },
+        {
+          "hanzi": "知道",
+          "pinyin": "zhī dào",
+          "meaning": "to know; to become aware of; also pr. [zhī dao]",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "lesson": 25,
+      "title": "Bài 25",
+      "words": [
+        {
+          "hanzi": "知识",
+          "pinyin": "zhī shi",
+          "meaning": "knowledge; intellectual",
+          "level": 1
+        },
+        {
+          "hanzi": "中",
+          "pinyin": "Zhōng",
+          "meaning": "China; Chinese; surname Zhong",
+          "level": 1
+        },
+        {
+          "hanzi": "中国",
+          "pinyin": "Zhōng guó",
+          "meaning": "China",
+          "level": 1
+        },
+        {
+          "hanzi": "中间",
+          "pinyin": "zhōng jiān",
+          "meaning": "the middle; the inside; in the middle; within; between; among; during; in the meantime",
+          "level": 1
+        },
+        {
+          "hanzi": "中文",
+          "pinyin": "Zhōng wén",
+          "meaning": "Chinese language",
+          "level": 1
+        },
+        {
+          "hanzi": "中午",
+          "pinyin": "zhōng wǔ",
+          "meaning": "noon; midday",
+          "level": 1
+        },
+        {
+          "hanzi": "中学",
+          "pinyin": "zhōng xué",
+          "meaning": "middle school",
+          "level": 1
+        },
+        {
+          "hanzi": "中学生",
+          "pinyin": "zhōng xué shēng",
+          "meaning": "middle-school student; high school student",
+          "level": 1
+        },
+        {
+          "hanzi": "重",
+          "pinyin": "chóng",
+          "meaning": "to repeat; repetition; again",
+          "level": 1
+        },
+        {
+          "hanzi": "重要",
+          "pinyin": "zhòng yào",
+          "meaning": "important; significant; major",
+          "level": 1
+        },
+        {
+          "hanzi": "住",
+          "pinyin": "zhù",
+          "meaning": "to live; to dwell; to stay",
+          "level": 1
+        },
+        {
+          "hanzi": "准备",
+          "pinyin": "zhǔn bèi",
+          "meaning": "preparation; to prepare; to intend",
+          "level": 1
+        },
+        {
+          "hanzi": "桌子",
+          "pinyin": "zhuō zi",
+          "meaning": "table; desk",
+          "level": 1
+        },
+        {
+          "hanzi": "字",
+          "pinyin": "zì",
+          "meaning": "letter; symbol; character",
+          "level": 1
+        },
+        {
+          "hanzi": "子",
+          "pinyin": "zǐ",
+          "meaning": "son; child; seed",
+          "level": 1
+        },
+        {
+          "hanzi": "走",
+          "pinyin": "zǒu",
+          "meaning": "to walk; to go; to run",
+          "level": 1
+        },
+        {
+          "hanzi": "走路",
+          "pinyin": "zǒu lù",
+          "meaning": "to walk; to go on foot",
+          "level": 1
+        },
+        {
+          "hanzi": "最",
+          "pinyin": "zuì",
+          "meaning": "variant of 最",
+          "level": 1
+        },
+        {
+          "hanzi": "最好",
+          "pinyin": "zuì hǎo",
+          "meaning": "best; (you) had better (do what we suggest)",
+          "level": 1
+        },
+        {
+          "hanzi": "最后",
+          "pinyin": "zuì hòu",
+          "meaning": "final; last; finally",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "lesson": 26,
+      "title": "Bài 26",
+      "words": [
+        {
+          "hanzi": "昨天",
+          "pinyin": "zuó tiān",
+          "meaning": "yesterday",
+          "level": 1
+        },
+        {
+          "hanzi": "左",
+          "pinyin": "Zuǒ",
+          "meaning": "surname Zuo",
+          "level": 1
+        },
+        {
+          "hanzi": "左边",
+          "pinyin": "zuǒ bian",
+          "meaning": "left; the left side; to the left of",
+          "level": 1
+        },
+        {
+          "hanzi": "坐",
+          "pinyin": "Zuò",
+          "meaning": "surname Zuo",
+          "level": 1
+        },
+        {
+          "hanzi": "坐下",
+          "pinyin": "zuò xia",
+          "meaning": "to sit down",
+          "level": 1
+        },
+        {
+          "hanzi": "做",
+          "pinyin": "zuò",
+          "meaning": "to make; to produce; to write; to compose; to do; to engage in; to hold (a party etc)",
+          "level": 1
+        }
+      ]
+    }
+  ]
+}
