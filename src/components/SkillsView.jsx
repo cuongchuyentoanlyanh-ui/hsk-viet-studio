@@ -251,7 +251,8 @@ export default function SkillsView({ onBumpSkill }) {
               type="button"
               onClick={() => {
                 const attempt = selectedChips.map((c) => c.word).join('');
-                const ok = attempt === reorderItem.answer;
+                const valid = reorderItem.acceptedAnswers || [reorderItem.answer];
+                const ok = valid.includes(attempt);
                 setRChecked(ok);
                 if (ok) {
                   onBumpSkill('reading');
