@@ -3,7 +3,7 @@
     "1": {
       "grammar": [
         {
-          "title": "Câu vị ngữ động từ (Chủ ngữ + 是 + Tân ngữ)",
+          "title": "Câu chữ 是 (Chủ ngữ + 是 + Tân ngữ)",
           "structure": "S + 是 + O",
           "note": "Dùng để giới thiệu tên, quốc tịch hoặc nghề nghiệp. Phủ định dùng 不是 (bú shì).",
           "examples": [
@@ -23,7 +23,7 @@
         {
           "title": "Trạng ngữ chỉ thời gian và địa điểm",
           "structure": "S + Thời gian + 在 + Địa điểm + V + O",
-          "note": "Trong tiếng Trung, thời gian và nơi chốn luôn đặt trước động từ chính.",
+          "note": "Thời gian có thể đặt trước hoặc sau chủ ngữ; nơi chốn (在 + Địa điểm) thường đặt trước động từ chính (trừ một số động từ như 住、放、坐 có thể đặt 在 ở sau).",
           "examples": [
             { "hanzi": "我今天在家学习汉语。", "pinyin": "Wǒ jīntiān zài jiā xuéxí Hànyǔ.", "meaning": "Hôm nay tôi học tiếng Trung ở nhà." }
           ]
@@ -54,7 +54,7 @@
         {
           "title": "So sánh hơn với 比",
           "structure": "A + 比 + B + Tính từ (+ 一点儿 / 得多)",
-          "note": "Không dùng 很 trước tính từ khi đã có 比.",
+          "note": "Không dùng 很 trước tính từ khi đã có 比. Để chỉ mức độ chênh lệch, đặt 一点儿 / 得多 / 多了 ở sau tính từ.",
           "examples": [
             { "hanzi": "今天比昨天冷得多。", "pinyin": "Jīntiān bǐ zuótiān lěng de duō.", "meaning": "Hôm nay lạnh hơn hôm qua nhiều." },
             { "hanzi": "坐飞机比坐火车快。", "pinyin": "Zuò fēijī bǐ zuò huǒchē kuài.", "meaning": "Đi máy bay nhanh hơn đi tàu hỏa." }
@@ -71,8 +71,8 @@
         },
         {
           "title": "Nhấn mạnh với cấu trúc 是…的",
-          "structure": "S + 是 + [Thời gian / Nơi chốn / Cách thức] + V + 的",
-          "note": "Dùng để nhấn mạnh chi tiết về một sự việc đã xảy ra.",
+          "structure": "S + 是 + [Thời gian / Nơi chốn / Cách thức] + V + (O) + 的",
+          "note": "Dùng để nhấn mạnh chi tiết (thời gian, địa điểm, phương tiện...) của một sự việc ĐÃ xảy ra.",
           "examples": [
             { "hanzi": "我是昨天到北京的。", "pinyin": "Wǒ shì zuótiān dào Běijīng de.", "meaning": "Tôi đến Bắc Kinh vào hôm qua." }
           ]
@@ -85,7 +85,7 @@
             { "speaker": "A", "hanzi": "明天的天气怎么样？", "pinyin": "Míngtiān de tiānqì zěnmeyàng?", "meaning": "Thời tiết ngày mai thế nào?" },
             { "speaker": "B", "hanzi": "天气预报说比今天暖和一点儿。", "pinyin": "Tiānqì yùbào shuō bǐ jīntiān nuǎnhuo yìdiǎnr.", "meaning": "Dự báo thời tiết nói ấm hơn hôm nay một chút." },
             { "speaker": "A", "hanzi": "太好了，我们去公园散步吧！", "pinyin": "Tài hǎo le, wǒmen qù gōngyuán sànbù ba!", "meaning": "Tuyệt quá, chúng mình ra công viên đi dạo nhé!" },
-            { "speaker": "B", "hanzi": "好啊，我是坐地铁去的，你呢？", "pinyin": "Hǎo a, wǒ shì zuò dìtiě qù de, nǐ ne?", "meaning": "Được đấy, mình đi tàu điện ngầm tới, còn bạn?" }
+            { "speaker": "B", "hanzi": "好啊，我坐地铁去，你呢？", "pinyin": "Hǎo a, wǒ zuò dìtiě qù, nǐ ne?", "meaning": "Được đấy, mình đi tàu điện ngầm tới, còn bạn?" }
           ]
         }
       ]
@@ -95,7 +95,7 @@
         {
           "title": "Câu chữ 把 (Xử trí tân ngữ)",
           "structure": "S + 把 + O + V + Thành phần khác",
-          "note": "Nhấn mạnh tác động làm thay đổi vị trí hoặc trạng thái của sự vật.",
+          "note": "Nhấn mạnh tác động làm thay đổi vị trí hoặc trạng thái của sự vật. Tân ngữ sau 把 phải xác định, và động từ không đứng một mình (cần kèm 了, bổ ngữ kết quả/xu hướng...).",
           "examples": [
             { "hanzi": "请把作业放在桌子上。", "pinyin": "Qǐng bǎ zuòyè fàng zài zhuōzi shàng.", "meaning": "Làm ơn đặt bài tập lên bàn." },
             { "hanzi": "我把房间打扫干净了。", "pinyin": "Wǒ bǎ fángjiān dǎsǎo gānjìng le.", "meaning": "Tôi đã dọn dẹp phòng sạch sẽ rồi." }
@@ -134,7 +134,7 @@
         {
           "title": "Cấu trúc 不但…而且… (Không những… mà còn…)",
           "structure": "S + 不但…，而且…",
-          "note": "Nối hai vế câu mang nghĩa tăng tiến. Chủ ngữ giống nhau thì đặt trước 不但.",
+          "note": "Nối hai vế câu mang nghĩa tăng tiến. Chủ ngữ giống nhau đặt trước 不但; chủ ngữ khác nhau đặt 不但 trước chủ ngữ 1.",
           "examples": [
             { "hanzi": "这家餐厅不但菜好吃，而且服务也很热情。", "pinyin": "Zhè jiā cāntīng búdàn cài hǎochī, érqiě fúwù yě hěn rèqíng.", "meaning": "Nhà hàng này không những món ăn ngon mà phục vụ cũng rất nhiệt tình." }
           ]
@@ -149,10 +149,12 @@
         },
         {
           "title": "Liên từ 因此 / 不过 / 甚至",
-          "structure": "A，因此 B (vì vậy) · 甚至 (thậm chí)",
+          "structure": "A，因此 B (vì vậy) · A，不过 B (nhưng mà) · 甚至 (thậm chí)",
           "note": "Giúp bài nói và bài viết HSK 4 mạch lạc, giàu sắc thái hơn.",
           "examples": [
-            { "hanzi": "他每天坚持练习，甚至周末也不休息。", "pinyin": "Tā měitiān jiānchí liànxí, shènzhì zhōumò yě bù xiūxi.", "meaning": "Anh ấy kiên trì luyện tập mỗi ngày, thậm chí cuối tuần cũng không nghỉ." }
+            { "hanzi": "他每天坚持练习，甚至周末也不休息。", "pinyin": "Tā měitiān jiānchí liànxí, shènzhì zhōumò yě bù xiūxi.", "meaning": "Anh ấy kiên trì luyện tập mỗi ngày, thậm chí cuối tuần cũng không nghỉ." },
+            { "hanzi": "他准备得很充分，因此顺利通过了考试。", "pinyin": "Tā zhǔnbèi de hěn chōngfèn, yīncǐ shùnlì tōngguò le kǎoshì.", "meaning": "Anh ấy chuẩn bị rất kỹ, vì vậy đã thuận lợi vượt qua kỳ thi." },
+            { "hanzi": "这件衣服很好看，不过有点儿贵。", "pinyin": "Zhè jiàn yīfu hěn hǎokàn, búguò yǒudiǎnr guì.", "meaning": "Chiếc áo này rất đẹp, nhưng hơi đắt một chút." }
           ]
         }
       ],
@@ -162,7 +164,7 @@
           "lines": [
             { "speaker": "A", "hanzi": "你平时这么忙，怎么还能坚持每天看书呢？", "pinyin": "Nǐ píngshí zhème máng, zěnme hái néng jiānchí měitiān kànshū ne?", "meaning": "Bình thường bạn bận như vậy, sao vẫn kiên trì đọc sách mỗi ngày được?" },
             { "speaker": "B", "hanzi": "阅读不但能开阔眼界，而且能让我在睡前放松心情。", "pinyin": "Yuèdú búdàn néng kāikuò yǎnjiè, érqiě néng ràng wǒ zài shuìqián fàngsōng xīnqíng.", "meaning": "Đọc sách không những mở mang tầm mắt mà còn giúp mình thư giãn trước khi ngủ." },
-            { "speaker": "A", "hanzi": "尽管我也很想读，但是一拿起手机就停不下来。", "pinyin": "Jǐnguǎn wǒ yě hěn xiǎng dú, dànshì yì náqǐ shǒujī jiù tíng bù xiàlái.", "meaning": "Dù mình cũng rất muốn đọc, nhưng cứ cầm điện thoại lên là không dứt ra được." },
+            { "speaker": "A", "hanzi": "尽管我也很想读，但是一拿起手机就停不下来。", "pinyin": "Jǐnguǎn wǒ yě hěn xiǎng dú, dànshì yì náqǐ shǒujī jiù tíng bu xiàlái.", "meaning": "Dù mình cũng rất muốn đọc, nhưng cứ cầm điện thoại lên là không dứt ra được." },
             { "speaker": "B", "hanzi": "你可以先从每天十五分钟开始，慢慢就会养成习惯。", "pinyin": "Nǐ kěyǐ xiān cóng měitiān shíwǔ fēnzhōng kāishǐ, mànmàn jiù huì yǎngchéng xíguàn.", "meaning": "Bạn có thể bắt đầu từ 15 phút mỗi ngày, dần dần sẽ thành thói quen." }
           ]
         }
@@ -171,7 +173,7 @@
   },
   "reorderDrills": [
     { "level": 1, "words": ["我", "是", "越南", "人"], "answer": "我是越南人", "pinyin": "Wǒ shì Yuènán rén", "meaning": "Tôi là người Việt Nam" },
-    { "level": 1, "words": ["今天", "我", "在", "家", "学习"], "answer": "今天我在家学习", "pinyin": "Jīntiān wǒ zài jiā xuéxí", "meaning": "Hôm nay tôi học ở nhà" },
+    { "level": 1, "words": ["今天", "我", "在", "家", "学习"], "answer": "今天我在家学习", "acceptedAnswers": ["今天我在家学习", "我今天在家学习"], "pinyin": "Jīntiān wǒ zài jiā xuéxí", "meaning": "Hôm nay tôi học ở nhà" },
     { "level": 1, "words": ["你", "喜欢", "喝", "茶", "吗"], "answer": "你喜欢喝茶吗", "pinyin": "Nǐ xǐhuan hē chá ma", "meaning": "Bạn có thích uống trà không" },
     { "level": 2, "words": ["今天", "比", "昨天", "冷", "得多"], "answer": "今天比昨天冷得多", "pinyin": "Jīntiān bǐ zuótiān lěng de duō", "meaning": "Hôm nay lạnh hơn hôm qua nhiều" },
     { "level": 2, "words": ["他", "买了", "一本", "新书"], "answer": "他买了一本新书", "pinyin": "Tā mǎi le yì běn xīn shū", "meaning": "Anh ấy đã mua một quyển sách mới" },
@@ -193,7 +195,7 @@
     { "level": 2, "type": "Ngữ pháp", "question": "Chọn câu đúng ngữ pháp để so sánh hơn:", "audioText": "今天比昨天冷。", "options": ["今天很比昨天冷。", "今天比昨天冷。", "今天比昨天很冷。", "昨天冷比今天。"], "answer": 1, "explain": "Mẫu so sánh A + 比 + B + Tính từ không đi kèm 很." },
     { "level": 2, "type": "Từ vựng", "question": "Chọn lượng từ đúng: 我买了三___书。", "audioText": "我买了三本书。", "options": ["杯", "只", "本", "件"], "answer": 2, "explain": "本 (běn) là lượng từ chuẩn dùng cho sách vở." },
     { "level": 2, "type": "Đọc hiểu", "question": "“我是坐地铁来的。” nhấn mạnh điều gì?", "audioText": "我是坐地铁来的。", "options": ["Thời gian đến", "Phương tiện đến", "Mục đích đến", "Người đi cùng"], "answer": 1, "explain": "Cấu trúc 是…的 đặt quanh 坐地铁 nên nhấn mạnh phương tiện (đi tàu điện ngầm)." },
-    { "level": 3, "type": "Ngữ pháp", "question": "Hoàn thành câu chữ 把: 请___窗户打开。", "audioText": "请把窗户打开。", "options": ["被", "比", "把", "从"], "answer": 2, "explain": "Câu xử trí tân ngữ dùng 把: 请把窗户打开 (Hãy mở cửa sổ ra)." },
+    { "level": 3, "type": "Ngữ pháp", "question": "Chọn giới từ đúng để hoàn thành câu: 请___窗户打开。", "audioText": "请把窗户打开。", "options": ["被", "比", "把", "从"], "answer": 2, "explain": "Câu xử trí tân ngữ dùng 把: 请把窗户打开 (Hãy mở cửa sổ ra)." },
     { "level": 3, "type": "Ngữ pháp", "question": "“因为下大雨，___比赛取消了。”", "audioText": "因为下大雨，所以比赛取消了。", "options": ["但是", "虽然", "所以", "如果"], "answer": 2, "explain": "Cặp liên từ nhân quả chuẩn là 因为…所以… (vì… nên…)." },
     { "level": 4, "type": "Ngữ pháp", "question": "“他___汉语说得好，而且写得也很漂亮。”", "audioText": "他不但汉语说得好，而且写得也很漂亮。", "options": ["尽管", "不但", "否则", "于是"], "answer": 1, "explain": "Cặp tăng tiến 不但…而且… (không những… mà còn…)." },
     { "level": 4, "type": "Đọc hiểu", "question": "Từ “坚持” (jiānchí) trong câu “坚持每天阅读” nghĩa là:", "audioText": "坚持每天阅读", "options": ["Từ bỏ", "Kiên trì", "Trì hoãn", "Thay đổi"], "answer": 1, "explain": "坚持 (jiānchí) có nghĩa là kiên trì, bền bỉ duy trì." }

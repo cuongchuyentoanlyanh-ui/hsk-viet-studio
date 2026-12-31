@@ -69,7 +69,7 @@
   "toneRules": [
     { "title": "Biến điệu hai thanh 3 (3 + 3 → 2 + 3)", "desc": "Khi hai thanh 3 đi liền nhau, chữ đầu đọc thành thanh 2.", "example": "你好 (nǐ hǎo → ní hǎo)", "meaning": "Xin chào" },
     { "title": "Biến điệu của 不 (bù)", "desc": "Trước thanh 4 đọc thành bú; đứng trước thanh 1, 2, 3 giữ nguyên bù.", "example": "不是 (bú shì) / 不好 (bù hǎo)", "meaning": "Không phải / Không tốt" },
-    { "title": "Biến điệu của 一 (yī)", "desc": "Đọc yí trước thanh 4; đọc yì trước thanh 1, 2, 3; đếm số đọc yī.", "example": "一个 (yí gè) / 一起 (yì qǐ)", "meaning": "Một cái / Cùng nhau" },
+    { "title": "Biến điệu của 一 (yī)", "desc": "Đọc yí trước thanh 4; đọc yì trước thanh 1, 2, 3; đếm số, số thứ tự (第一) hoặc đứng cuối từ giữ nguyên yī.", "example": "一个 (yí gè) / 一起 (yì qǐ) / 第一 (dì-yī)", "meaning": "Một cái / Cùng nhau / Thứ nhất" },
     { "title": "Quy tắc đặt dấu thanh", "desc": "Ưu tiên theo thứ tự a → o → e → i/u/ü. Với cặp iu/ui, dấu đặt ở chữ cái sau.", "example": "好 hǎo · 六 liù · 水 shuǐ", "meaning": "Tốt · Sáu · Nước" }
   ],
   "toneQuizSets": [

@@ -28,7 +28,7 @@
   { "radical": "心", "name": "Tâm (忄)", "meaning": "trái tim, cảm xúc", "strokes": 4, "examples": ["想", "忙", "快"] },
   { "radical": "手", "name": "Thủ (扌)", "meaning": "bàn tay, động tác", "strokes": 4, "examples": ["打", "找", "拿"] },
   { "radical": "日", "name": "Nhật", "meaning": "mặt trời, ngày", "strokes": 4, "examples": ["明", "时", "早"] },
-  { "radical": "月", "name": "Nguyệt", "meaning": "mặt trăng / cơ thể", "strokes": 4, "examples": ["朋", "期", "肉"] },
+  { "radical": "月", "name": "Nguyệt", "meaning": "mặt trăng / cơ thể", "strokes": 4, "examples": ["朋", "期", "胖"] },
   { "radical": "木", "name": "Mộc", "meaning": "cây, gỗ", "strokes": 4, "examples": ["本", "机", "杯"] },
   { "radical": "水", "name": "Thủy (氵)", "meaning": "nước, chất lỏng", "strokes": 4, "examples": ["没", "海", "洗"] },
   { "radical": "火", "name": "Hỏa (灬)", "meaning": "lửa, nhiệt", "strokes": 4, "examples": ["热", "点", "烧"] },
@@ -50,7 +50,7 @@
   { "radical": "辶", "name": "Sước", "meaning": "đi lại, đường xa", "strokes": 3, "examples": ["这", "进", "远"] },
   { "radical": "门", "name": "Môn", "meaning": "cửa, lối vào", "strokes": 3, "examples": ["问", "间", "开"] },
   { "radical": "雨", "name": "Vũ", "meaning": "mưa, thời tiết", "strokes": 8, "examples": ["雨", "雪", "零"] },
-  { "radical": "食", "name": "Thực (饣)", "meaning": "ăn uống, thức ăn", "strokes": 3, "examples": ["饭", "饿", "饺"] },
+  { "radical": "饣", "name": "Thực (食)", "meaning": "ăn uống, thức ăn", "strokes": 3, "examples": ["饭", "饿", "饺"] },
   { "radical": "马", "name": "Mã", "meaning": "con ngựa", "strokes": 3, "examples": ["马", "妈", "骑"] },
-  { "radical": "金", "name": "Kim (钅)", "meaning": "kim loại, tiền", "strokes": 5, "examples": ["钱", "银", "错"] }
+  { "radical": "钅", "name": "Kim (金)", "meaning": "kim loại, tiền", "strokes": 5, "examples": ["钱", "银", "错"] }
 ]
